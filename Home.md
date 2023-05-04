@@ -1,4 +1,4 @@
-<h1 font-size:10px> Xây dựng website quản lí bán hàng thể thao</h1>
+<h1 font-size:50px> Xây dựng website quản lí bán hàng thể thao</h1>
 
 ## Thành Viên
 * Đào Nhật Khánh
@@ -75,12 +75,66 @@ Mục tiêu phần mềm :
 Yêu cầu phi chức năng : 
 * Cần xây dựng một hệ thống với giao diện đẹp, dễ nhìn, dễ thao tác, tốc độ xử lý nhanh, chính xác. CSDL phải được đảm bảo khi hệ thống hoạt động, bảo mật thông tin khách hàng
 ### Mô hình use case
-|Actor|Chức năng|
-|-----|---------|
-|Guest User|* Đăng ký tài khoản
-* Xem các danh mục sản phẩm
-* Tìm kiếm sản phẩm
-* Xem thông tin sản phẩm|
+
+<table>
+  <tr>   
+      <th>Actor</th>
+      <th>Chức năng </th>
+   </tr>
+      <th>Guest User</th>
+      <th> <ul>
+  <li>Đăng ký tài khoản</li>
+  <li>Xem các danh mục sản phẩm</li>
+  <li>Tìm kiếm sản phẩm</li>
+  <li>Xem thông tin sản phẩm</li>
+</ul>
+      </th>
+   <tr>
+      <th>Member User</th>
+      <th> <h4>Có tất cả chức năng của Guest User, bổ sung thêm các chức năng : 
+</h4>
+<ul>
+           <li>Đăng nhập</li>
+           <li>Xem/Update thông tin tài khoản</li>
+           <li>Tạo đơn đặt hàng</li>
+           <li>Quản lý đơn đặt hàng</li>
+<li>Thanh toán đơn hàng</li>
+<li>Phản hồi, bảo hành sản phẩm/li>
+</ul>
+      </th>
+  </tr>
+  <tr>
+      <th>Nhân viên bán hàng</th>
+      <th> <h4>Có tất cả chức năng của User, bổ sung thêm các chức năng : 
+</h4>
+<ul>
+           <li>Thêm/Xóa/Cập nhật thông tin sản phẩm
+</li>
+           <li>Quản lý đơn đặt hàng : Kiểm tra số lượng đơn hàng, chốt đơn, giao
+</li>
+           <li>Phản hồi các thông tin liên quan đến sản phẩm đến khách hàng</li>
+</ul>
+      </th>
+  </tr>
+  <tr>
+      <th>Admin</th>
+      <th>
+<ul>
+           <li>Xem thống kê doanh thu
+</li>
+           <li>Quản lý thông tin nhân viên bán hàng/User
+</li>
+</ul>
+      </th>
+  </tr>
+  <tr>
+      <th>Hệ thống thanh toán</th>
+      <th>
+Chịu trách nhiệm quản lý cho việc thanh toán trực tuyến
+      </th>
+  </tr>
+</table>
+
 
 ## Phạm vi
 
