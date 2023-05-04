@@ -22,7 +22,7 @@ Mục tiêu phần mềm :
 
 
 ## Phân tích thiết kế
-### User story
+### User stories
 * Với vai trò là người dùng, tôi muốn có thể tạo tài khoản trên trang web để theo dõi đơn hàng của mình và nhận được các gợi ý cá nhân hóa.
 * Với vai trò là người dùng, tôi muốn có thể thêm sản phẩm vào giỏ hàng và mua hàng trực tuyến để dễ dàng mua những gì tôi cần.
 * Với vai trò là người dùng, tôi muốn có thể lọc sản phẩm theo danh mục, thương hiệu, giá cả và các thuộc tính khác để tìm sản phẩm phù hợp với nhu cầu và sở thích của mình.
