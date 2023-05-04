@@ -1,4 +1,4 @@
-<h1 font-size:100px> Xây dựng website quản lí bán hàng thể thao</h1>
+<h1 font-size:10px> Xây dựng website quản lí bán hàng thể thao</h1>
 
 ## Thành Viên
 * Đào Nhật Khánh
