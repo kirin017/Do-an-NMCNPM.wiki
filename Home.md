@@ -7,15 +7,15 @@
 ## Tổng quan
 
 * Yêu cầu chung của phần mềm
-* * Tìm hiểu về hoạt động kinh doanh thương mại điện tử
-* * Tìm hiểu các giải pháp xây dựng một website thương mại điện tử như thế nào
-* * Xây dựng một website mang tính thương mại hóa
-* * Xây dựng một trang web với đầy đủ các tính năng phục vụ cho việc bán hàng trực tuyến
+- Tìm hiểu về hoạt động kinh doanh thương mại điện tử
+-Tìm hiểu các giải pháp xây dựng một website thương mại điện tử như thế nào
+- Xây dựng một website mang tính thương mại hóa
+- Xây dựng một trang web với đầy đủ các tính năng phục vụ cho việc bán hàng trực tuyến
 * Mục tiêu phần mềm : 
-* * Hiểu biết hình thức kinh doanh thương mại điện tử
-* * Hiểu biết về các giải pháp xây dựng một website thương mại điện tử
-* * Xây dựng một website mang lại thuận tiện cho người dùng, tiết kiệm thời gian khi có nhu cầu mua một sản phẩm
-* * Xây dựng Website giúp cho nhân viên quản lý thông tin một cách trực quan, thuận tiện
+- Hiểu biết hình thức kinh doanh thương mại điện tử
+- Hiểu biết về các giải pháp xây dựng một website thương mại điện tử
+- Xây dựng một website mang lại thuận tiện cho người dùng, tiết kiệm thời gian khi có nhu cầu mua một sản phẩm
+- Xây dựng Website giúp cho nhân viên quản lý thông tin một cách trực quan, thuận tiện
 * Đối tượng người dùng : Phục vụ cho tất cả mọi người có nhu cầu mua sắm các sản phẩm thể thao
 
 
