@@ -137,6 +137,9 @@ Chịu trách nhiệm quản lý cho việc thanh toán trực tuyến
 
 ![usecase  MConverter eu](https://user-images.githubusercontent.com/113035712/236389595-b1350f25-b9e1-4966-a383-090136b53043.jpg)
 
+![Class_diagram_page-0001](https://user-images.githubusercontent.com/113035712/236390351-e0aacd8b-9a48-4a8a-9a80-048f9aeae90f.jpg)
+
+
 ## Phạm vi
 
 Phạm vi của đề tài sẽ tập trung vào:
