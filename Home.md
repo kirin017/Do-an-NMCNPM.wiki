@@ -9,7 +9,7 @@
 
 Yêu cầu chung của phần mềm
 - Tìm hiểu về hoạt động kinh doanh thương mại điện tử
--Tìm hiểu các giải pháp xây dựng một website thương mại điện tử như thế nào
+- Tìm hiểu các giải pháp xây dựng một website thương mại điện tử như thế nào
 - Xây dựng một website mang tính thương mại hóa
 - Xây dựng một trang web với đầy đủ các tính năng phục vụ cho việc bán hàng trực tuyến
 
