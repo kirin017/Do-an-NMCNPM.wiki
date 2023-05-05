@@ -140,10 +140,10 @@ Chịu trách nhiệm quản lý cho việc thanh toán trực tuyến
 
 Phạm vi của đề tài sẽ tập trung vào:
 
-- Phát triển ứng dụng di động sử dụng React Native
+- Phát triển trang web bán hàng thể thao cho cửa hàng 
 - Tích hợp các chức năng đăng nhập, tìm kiếm và đặt hàng sản phẩm thời trang
-- Tối ưu hóa trải nghiệm người dùng trên ứng dụng
+- Tối ưu hóa trải nghiệm người dùng trên website
 
 ## Kết luận
 
-Đề tài này sẽ giúp chúng ta hiểu rõ hơn về cách phát triển ứng dụng di động sử dụng React JS và cải thiện trải nghiệm người dùng trên ứng dụng.```
+Đề tài này sẽ giúp chúng ta hiểu rõ hơn về cách phát triển website bán hàng sử dụng React JS và cải thiện trải nghiệm người dùng trên web.```
