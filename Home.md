@@ -99,7 +99,7 @@ Yêu cầu phi chức năng :
            <li>Tạo đơn đặt hàng</li>
            <li>Quản lý đơn đặt hàng</li>
 <li>Thanh toán đơn hàng</li>
-<li>Phản hồi, bảo hành sản phẩm/li>
+<li>Phản hồi, bảo hành sản phẩm</li>
 </ul>
       </th>
   </tr>
