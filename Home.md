@@ -1,10 +1,20 @@
 <h1 font-size:50px> Xây dựng website quản lí bán hàng thể thao</h1>
 
 ## Thành Viên
-* Đào Nhật Khánh
-* Cáp Hữu Anh Trí
-* Nguyễn Hữu Huy
-* Nguyễn Thành Đăng
+- **Đào Nhật Khánh**
+  - MSSV: 2152xxxx
+- **Cáp Hữu Anh Trí**
+  - MSSV : 21522700
+- **Nguyễn Hữu Huy**
+  - MSSV : 21522153
+- **Nguyễn Thành Đăng**
+  - MSSV : 21521921
+## Giảng viên hướng dẫn 
+-  **Đinh Nguyễn Anh Dũng**
+## Môn học 
+- SE104.N28.CLC
+## Lời mở đầu
+
 ## Tổng quan
 
 Yêu cầu chung của phần mềm
