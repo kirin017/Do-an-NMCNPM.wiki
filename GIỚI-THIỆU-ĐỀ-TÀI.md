@@ -9,3 +9,4 @@
 - Qua thời gian học tập, nghiên cứu và lĩnh hội các kiến thức được học trên lớp, chúng em nhận thấy rằng, để quản lý được các công việc như lĩnh vực quản lý kinh doanh, quản lý về các thủ tục hành chính, quản lý tài sản của một công ty, ... thì cần một công cụ giúp xử lý các công việc đó một cách hiệu quả, tiết kiệm thời gian và chính xác nhất. Vì vậy, chúng em chọn đề tài xây dựng phần mềm quản lý cửa hàng bán đồ thể thao là đề tài báo cáo cho đồ án cho môn học này.
 # Yêu cầu chung của phần mềm
 # Mục tiêu của phần mềm
+# Đối tượng người dùng
