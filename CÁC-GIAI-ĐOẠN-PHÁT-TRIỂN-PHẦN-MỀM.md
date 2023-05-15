@@ -1,4 +1,3 @@
-# CÁC GIAI ĐOẠN PHÁT TRIỂN PHẦN MỀM
 <table>
   <tr>   
       <th>STT</th>
