@@ -2,7 +2,7 @@
 
 ## Thành Viên
 - **Đào Nhật Khánh**
-  - MSSV: 2152xxxx
+  - MSSV: 21522203
 - **Cáp Hữu Anh Trí**
   - MSSV : 21522700
 - **Nguyễn Hữu Huy**
