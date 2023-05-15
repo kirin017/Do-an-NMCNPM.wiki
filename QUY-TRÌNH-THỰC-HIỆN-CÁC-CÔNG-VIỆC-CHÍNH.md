@@ -32,4 +32,65 @@
      <td>Tất cả thành viên</td>
      <td>Qua giai đoạn khảo sát, nhóm đã đề xuất ra các ý tưởng và thống nhất các chức năng chính và phụ của phần mềm nhằm đáp ứng nhu cầu của người dùng và quản lý</td>
    </tr>
+   <tr>
+      <td>3</td>
+      <th>Thiết kế hệ thống</th>
+      <td> 
+<ul>
+  <li>Thông qua thông tin được thu thập từ quá trình khảo sát và phân tích hệ thống, chuyển hóa vào phần mềm, công cụ chuyển dụng để đặc tả thiết kế hệ thống chi tiết</li>
+  <li>Vẽ sơ đồ USE CASE : phân tích nghiệp vụ tổng quan </li>
+  <li>Vẽ ACTIVITY DIAGRAM </li>
+  <li>Vẽ SEQUENCE DIAGRAM </li>
+
+</ul>
+      </td>
+     <td>Tất cả thành viên</td>
+     <td></td>
+   </tr>
+   <tr>
+      <td>4</td>
+      <th>Thiết kế dữ liệu</th>
+      <td> 
+<ul>
+  <li>Thiết kế dữ liệu tương ứng với từng loại yêu cầu của phần mềm để đảm bảo được tính đúng đắn và tính tiến hóa với phần mềm, có hiệu quả về mặt truy xuất và lưu trữ</li>
+  <li>Xác định và lập danh sách các bảng dữ liệu cần thiết cho các yêu cầu của phần mềm  </li>
+  <li>Xây dựng sơ đồ logic cụ thể của phần mềm  </li>
+  <li>Thiết kế cơ sở dữ liệu, các hàm truy vấn, thủ tục để truy xuất dữ liệu từ cơ sở dữ liệu </li>
+
+</ul>
+      </td>
+     <td>Tất cả thành viên</td>
+     <td></td>
+   </tr>
+   <tr>
+      <td>5</td>
+      <th>Thiết kế giao diện</th>
+      <td> 
+<ul>
+  <li>Lập ra danh sách các màn hình khi người dùng, admin tương tác với phần mềm  </li>
+  <li>Mô tả các đối tượng trên từng màn hình   </li>
+  <li>Xác định những chức năng hiển thị trên từng màn hình   </li>
+
+</ul>
+      </td>
+     <td>Tất cả thành viên</td>
+     <td></td>
+   </tr>
+   <tr>
+      <td>6</td>
+      <th>Code và Kiểm thử</th>
+      <td> 
+<ul>
+  <li>Lựa chọn hệ quản trị cơ sở dữ liệu và cài đặt cơ sở dữ liệu cho hệ thống  </li>
+  <li>Lựa chọn công cụ lập trình để xây dựng các modules chương trình của hệ thống</li>
+  <li>Lựa chọn công cụ để xây dựng giao diện hệ thống</li>
+  <li>Lựa chọn công cụ kiểm thử, kiểm chứng các modules chức năng của hệ thống, chuyển các thiết kế thành các chương trình</li>
+  <li>Viết TEST CASE theo yêu cầu, cần phải rõ ràng để kiểm tra tính hiệu quả của hệ thống</li>
+  <li>Thực hiện và triển khai CODE </li>
+
+</ul>
+      </td>
+     <td>Tất cả thành viên</td>
+     <td></td>
+   </tr>
 </table>
