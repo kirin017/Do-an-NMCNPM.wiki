@@ -7,7 +7,8 @@
       <th>Phân công </th>
       <th>Kết quả đạt được </th>
    </tr>
-   <tr>
+   <tr>      <td>1</td>
+
       <td>1</td>
       <th>Khảo sát dự án</th>
       <td> 
