@@ -1,14 +1,12 @@
 <h1 font-size:50px> Xây dựng website quản lí bán hàng thể thao</h1>
 
 ## Thành Viên
-- **Đào Nhật Khánh**
-  - MSSV: 21522203
-- **Cáp Hữu Anh Trí**
-  - MSSV : 21522700
-- **Nguyễn Hữu Huy**
-  - MSSV : 21522153
-- **Nguyễn Thành Đăng**
-  - MSSV : 21521921
+| STT | Họ và tên | MSSV |
+|-------|-------|-------|
+| 1 | Đào Nhật Khánh | 21522203 |
+| 2 | Cáp Hữu Anh Trí | 21522700 |
+| 3 | Nguyễn Hữu Huy | 21522153|
+| 4 | Nguyễn Thành Đăng | 21521921|
 ## Giảng viên hướng dẫn 
 -  **Đinh Nguyễn Anh Dũng**
 ## Môn học 
