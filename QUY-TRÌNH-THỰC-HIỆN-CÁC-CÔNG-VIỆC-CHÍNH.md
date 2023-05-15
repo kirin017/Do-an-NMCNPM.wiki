@@ -93,4 +93,23 @@
      <td>Tất cả thành viên</td>
      <td></td>
    </tr>
+   <tr>
+      <td>7</td>
+      <th>Triển khai và bảo trì</th>
+      <td> 
+<ul>
+  <li>Cài đặt phần mềm</li>
+  <li>Tổ chức hệ thống quản lý và bảo trì </li>
+  <li>Phát hiện các sai sót, khuyết điểm của hệ thống</li>
+  <li>Đào tạo và hướng dẫn sử dụng</li>
+  <li>Cải tiến và chỉnh sửa</li>
+  <li>Bảo hành</li>
+  <li>Nâng cấp chương trình khi có phiên bản mới</li>
+
+
+</ul>
+      </td>
+     <td>Tất cả thành viên</td>
+     <td></td>
+   </tr>
 </table>
