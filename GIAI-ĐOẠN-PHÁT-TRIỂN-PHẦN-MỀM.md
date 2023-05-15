@@ -1,4 +1,3 @@
-
 <table>
   <tr>   
       <th>STT</th>
@@ -7,8 +6,7 @@
       <th>Phân công </th>
       <th>Kết quả đạt được </th>
    </tr>
-   <tr>      <td>1</td>
-
+   <tr>    
       <td>1</td>
       <th>Khảo sát dự án</th>
       <td> 
