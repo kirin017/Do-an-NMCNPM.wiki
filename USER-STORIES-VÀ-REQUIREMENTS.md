@@ -57,11 +57,10 @@
 2. Là một nhân viên quản lý, tôi muốn có khả năng quản lý thông tin chi tiết của từng sản phẩm để bổ sung các mô tả, hình ảnh, giá cả và thông tin khác.
 3. Là một nhân viên quản lý, tôi muốn có khả năng quản lý đơn hàng để xem thông tin chi tiết về các đơn hàng mới, đang xử lý và đã hoàn thành.
 4. Là một nhân viên quản lý, tôi muốn có khả năng quản lý khách hàng để xem thông tin cá nhân, lịch sử mua hàng và chi tiết đơn hàng của từng khách hàng.
-5. Là một nhân viên quản lý, tôi muốn có khả năng quản lý giỏ hàng của khách hàng để hỗ trợ họ trong quá trình mua sắm và giải quyết các vấn đề liên quan đến giỏ hàng.
-6. Là một nhân viên quản lý, tôi muốn có khả năng quản lí mã giảm giá và ưu đãi để tạo và quản lý các chương trình khuyến mãi và giảm giá.
-7. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống đánh giá và nhận xét từ khách hàng để kiểm tra phản hồi của khách hàng và tương tác với họ khi cần thiết.
-8. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống thanh toán để kiểm tra trạng thái thanh toán và xử lý các yêu cầu liên quan đến thanh toán.
-9. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống vận chuyển và giao hàng để theo dõi và cập nhật trạng thái vận chuyển của các đơn hàng.
+5. Là một nhân viên quản lý, tôi muốn có khả năng quản lí mã giảm giá và ưu đãi để tạo và quản lý các chương trình khuyến mãi và giảm giá.
+6. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống đánh giá và nhận xét từ khách hàng để kiểm tra phản hồi của khách hàng và tương tác với họ khi cần thiết.
+7. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống thanh toán để kiểm tra trạng thái thanh toán và xử lý các yêu cầu liên quan đến thanh toán.
+8. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống vận chuyển và giao hàng để theo dõi và cập nhật trạng thái vận chuyển của các đơn hàng.
 ### Requirements
 1. Quản lý sản phẩm:
 * Cho phép thêm, sửa, xóa sản phẩm.
@@ -84,9 +83,9 @@
 6. Quản lý bình luận và đánh giá:
 * Hiển thị và quản lý bình luận và đánh giá sản phẩm từ khách hàng.
 * Cho phép phản hồi và xóa bình luận không phù hợp.
-7. Quản lý phiếu nhập hàng:
-* Ghi nhận thông tin phiếu nhập hàng từ nhà cung cấp.
-* Cập nhật số lượng hàng hóa và giá cả.
+7. Quản lý hệ thống thanh toán:
+* Ghi nhận thông tin thanh toán.
+* Thêm, xóa, cập nhật thông tin thanh toán.
 8. Quản lý vận chuyển:
 * Quản lý thông tin vận chuyển hàng từ kho đến khách hàng.
 * Ghi nhận thông tin phương tiện vận chuyển và cập nhật tình trạng giao hàng.
@@ -107,11 +106,15 @@
 * Trả lương cho nhân viên.
 2. Quản lí danh mục sản phẩm
 * Thêm, xóa cập nhật danh mục sản phẩm
-3. Quản lí giao diện website
+3. Quản lí thông tin sản phẩm
+* Thêm, cập nhất thông tin sản phẩm(số lượng, khuyến mãi, đánh giá)
+4. Quản lí giao diện website
 * Chỉnh sửa và cập nhật giao diện của website
-4. Quản lý thông kê và bảo cáo về sản phẩm.
+5. Quản lý thông kê và bảo cáo về sản phẩm.
 * Xem được các thống kê và biểu đồ về các sản phẩm.
 * Xem được thống kê và biểu đồ về doanh thu.
-5. Quản lý tài khoản người dùng.
+6. Quản lý doanh thu
+* Xem được doanh thu của từng sản phẩm theo từng thời điểm. (ngày, tháng, năm)
+7. Quản lý tài khoản người dùng.
 * Xem được thông tin tài khoản người dùng.
 * Cập nhật lại tài khoản người dùng khi bị mất.
