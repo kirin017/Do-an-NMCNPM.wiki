@@ -92,37 +92,3 @@
 * Quản lý thông tin vận chuyển hàng từ kho đến khách hàng.
 * Ghi nhận thông tin phương tiện vận chuyển và cập nhật tình trạng giao hàng.
 
-<table>
-  <tr>
-    <th>Tính năng</th>
-    <th>Chức năng</th>
-  </tr>
-  <tr>
-    <td>Quản lý danh mục sản phẩm</td>
-    <td>Thêm, sửa, xóa, cập nhật sản phẩm.</td>
-  </tr>
-  <tr>
-    <td>Quản lý thông tin sản phẩm</td>
-    <td>Thêm, xóa cập nhập thông tin chi tiết của sản phẩm, giá sản phẩm, số lượng hàng tồn kho.</td>
-</tr>
-  <tr>
-      <td>Quản lý đơn hàng</td>
-      <td>Xem được số lượng đơn hàng, thông tin chi tiết của từng đơn hàng, trạng thái của từng đơn hàng.</td>
-  </tr>
-  <tr>
-      <td>Quản lý thông tin khách hàng</td>
-      <td>Xem thông tin của khách hàng, lịch sử mua hàng và chi tiết từng đơn hàng của khách hàng.</td>
-  </tr>
-  <tr>
-      <td>Quản lý hệ thống đánh giá và nhận xét sản phẩm của khách hàng.</td>
-      <td>Xem thông tin phản hồi, đánh giá của khách hàng. Tương tác những câu hỏi khách hàng đưa ra.</td>
-  </tr>
-  <tr>
-      <td>Quản lý hệ thống thanh toán</td>
-      <td>Tạo mới các yêu cầu thanh toán, kiểm tra trạng thái thanh toán.</td>
-  </tr>
-  <tr>
-   <td>Quản lý hệ thống vận chuyển</td>
-   <td>Tạo đơn vận chuyển, theo dõi và cập nhật trạng thái vận chuyển của đơn hàng.</td>
-  </tr>
-</table>
