@@ -51,3 +51,51 @@
 13. Tạo tài khoản cá nhân:
   * Hệ thống cần cung cấp chức năng tạo tài khoản cá nhân và đăng nhập tài khoản cho khách hàng, cho phép quản lý thông tin cá nhân, địa chỉ giao hàng và xem lịch sử mua hàng.
   * Người dùng có thể tạo tài khoản riêng để quản lý thông tin cá nhân và tiện lợi trong quá trình mua sắm.
+# User stories và Requirements cho trang web của nhân viên bán hàng
+### User stories
+1. Là một nhân viên quản lý, tôi muốn có khả năng quản lý danh mục sản phẩm để tạo và cập nhật danh sách các sản phẩm có sẵn trên website.
+2. Là một nhân viên quản lý, tôi muốn có khả năng quản lý thông tin chi tiết của từng sản phẩm để bổ sung các mô tả, hình ảnh, giá cả và thông tin khác.
+3. Là một nhân viên quản lý, tôi muốn có khả năng quản lý đơn hàng để xem thông tin chi tiết về các đơn hàng mới, đang xử lý và đã hoàn thành.
+4. Là một nhân viên quản lý, tôi muốn có khả năng quản lý khách hàng để xem thông tin cá nhân, lịch sử mua hàng và chi tiết đơn hàng của từng khách hàng.
+5. Là một nhân viên quản lý, tôi muốn có khả năng quản lý giỏ hàng của khách hàng để hỗ trợ họ trong quá trình mua sắm và giải quyết các vấn đề liên quan đến giỏ hàng.
+6. Là một nhân viên quản lý, tôi muốn có khả năng quản lí mã giảm giá và ưu đãi để tạo và quản lý các chương trình khuyến mãi và giảm giá.
+7. Là một nhân viên quản lý, tôi muốn có khả năng quản lý báo cáo và thống kê để theo dõi doanh thu, số lượng đơn hàng, sản phẩm bán chạy, và các thông số kinh doanh khác.
+8. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống đánh giá và nhận xét từ khách hàng để kiểm tra phản hồi của khách hàng và tương tác với họ khi cần thiết.
+9. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống thanh toán để kiểm tra trạng thái thanh toán và xử lý các yêu cầu liên quan đến thanh toán.
+10. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống vận chuyển và giao hàng để theo dõi và cập nhật trạng thái vận chuyển của các đơn hàng.
+### Requirements
+
+<table>
+  <tr>
+    <th>Tính năng</th>
+    <th>Chức năng</th>
+  </tr>
+  <tr>
+    <td>Quản lý danh mục sản phẩm</td>
+    <td>Thêm, sửa, xóa, cập nhật sản phẩm.</td>
+  </tr>
+  <tr>
+    <td>Quản lý thông tin sản phẩm</td>
+    <td>Thêm, xóa cập nhập thông tin chi tiết của sản phẩm, giá sản phẩm, số lượng hàng tồn kho.</td>
+</tr>
+  <tr>
+      <td>Quản lý đơn hàng</td>
+      <td>Xem được số lượng đơn hàng, thông tin chi tiết của từng đơn hàng, trạng thái của từng đơn hàng.</td>
+  </tr>
+  <tr>
+      <td>Quản lý thông tin khách hàng</td>
+      <td>Xem thông tin của khách hàng, lịch sử mua hàng và chi tiết từng đơn hàng của khách hàng.</td>
+  </tr>
+  <tr>
+      <td>Quản lý hệ thống đánh giá và nhận xét sản phẩm của khách hàng.</td>
+      <td>Xem thông tin phản hồi, đánh giá của khách hàng. Tương tác những câu hỏi khách hàng đưa ra.</td>
+  </tr>
+  <tr>
+      <td>Quản lý hệ thống thanh toán</td>
+      <td>Tạo mới các yêu cầu thanh toán, kiểm tra trạng thái thanh toán.</td>
+  </tr>
+  <tr>
+   <td>Quản lý hệ thống vận chuyển</td>
+   <td>Tạo đơn vận chuyển, theo dõi và cập nhật trạng thái vận chuyển của đơn hàng.</td>
+  </tr>
+</table>
