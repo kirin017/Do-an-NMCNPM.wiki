@@ -51,7 +51,7 @@
 13. Tạo tài khoản cá nhân:
   * Hệ thống cần cung cấp chức năng tạo tài khoản cá nhân và đăng nhập tài khoản cho khách hàng, cho phép quản lý thông tin cá nhân, địa chỉ giao hàng và xem lịch sử mua hàng.
   * Người dùng có thể tạo tài khoản riêng để quản lý thông tin cá nhân và tiện lợi trong quá trình mua sắm.
-# User stories và Requirements cho trang web của nhân viên bán hàng
+# User stories và requirements cho nhân viên bán hàng
 ### User stories
 1. Là một nhân viên quản lý, tôi muốn có khả năng quản lý danh mục sản phẩm để tạo và cập nhật danh sách các sản phẩm có sẵn trên website.
 2. Là một nhân viên quản lý, tôi muốn có khả năng quản lý thông tin chi tiết của từng sản phẩm để bổ sung các mô tả, hình ảnh, giá cả và thông tin khác.
@@ -59,10 +59,9 @@
 4. Là một nhân viên quản lý, tôi muốn có khả năng quản lý khách hàng để xem thông tin cá nhân, lịch sử mua hàng và chi tiết đơn hàng của từng khách hàng.
 5. Là một nhân viên quản lý, tôi muốn có khả năng quản lý giỏ hàng của khách hàng để hỗ trợ họ trong quá trình mua sắm và giải quyết các vấn đề liên quan đến giỏ hàng.
 6. Là một nhân viên quản lý, tôi muốn có khả năng quản lí mã giảm giá và ưu đãi để tạo và quản lý các chương trình khuyến mãi và giảm giá.
-7. Là một nhân viên quản lý, tôi muốn có khả năng quản lý báo cáo và thống kê để theo dõi doanh thu, số lượng đơn hàng, sản phẩm bán chạy, và các thông số kinh doanh khác.
-8. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống đánh giá và nhận xét từ khách hàng để kiểm tra phản hồi của khách hàng và tương tác với họ khi cần thiết.
-9. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống thanh toán để kiểm tra trạng thái thanh toán và xử lý các yêu cầu liên quan đến thanh toán.
-10. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống vận chuyển và giao hàng để theo dõi và cập nhật trạng thái vận chuyển của các đơn hàng.
+7. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống đánh giá và nhận xét từ khách hàng để kiểm tra phản hồi của khách hàng và tương tác với họ khi cần thiết.
+8. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống thanh toán để kiểm tra trạng thái thanh toán và xử lý các yêu cầu liên quan đến thanh toán.
+9. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống vận chuyển và giao hàng để theo dõi và cập nhật trạng thái vận chuyển của các đơn hàng.
 ### Requirements
 1. Quản lý sản phẩm:
 * Cho phép thêm, sửa, xóa sản phẩm.
@@ -92,3 +91,27 @@
 * Quản lý thông tin vận chuyển hàng từ kho đến khách hàng.
 * Ghi nhận thông tin phương tiện vận chuyển và cập nhật tình trạng giao hàng.
 
+# User stories và requirements cho admin website
+### User stories
+1. Là admin của website, tôi muốn quản lí được thông tin các nhân viên.
+2. Là admin của website, tôi muốn quản lí được các danh mục sản phẩm
+3. Là admin của website, tôi muốn quản lí được thông tin các sản phẩm.
+4. Là admin của website, tôi muốn quản lí được giao diện của website.
+5. Là admin của website, tôi muôn quản lí các báo cáo và xem được các thống kê về sản phẩm.
+6. Là admin của website, tôi muốn quản lí doanh thu của các sản phẩm.
+7. Là admin của website, tôi muốn quản lí tài khoản người dùng.
+### Requirements
+1. Quản lí nhân viên
+* Thêm, xóa, cập nhật thông tin nhân viên.
+* Giao ca nhân viên.
+* Trả lương cho nhân viên.
+2. Quản lí danh mục sản phẩm
+* Thêm, xóa cập nhật danh mục sản phẩm
+3. Quản lí giao diện website
+* Chỉnh sửa và cập nhật giao diện của website
+4. Quản lý thông kê và bảo cáo về sản phẩm.
+* Xem được các thống kê và biểu đồ về các sản phẩm.
+* Xem được thống kê và biểu đồ về doanh thu.
+5. Quản lý tài khoản người dùng.
+* Xem được thông tin tài khoản người dùng.
+* Cập nhật lại tài khoản người dùng khi bị mất.
