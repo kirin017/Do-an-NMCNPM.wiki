@@ -64,6 +64,33 @@
 9. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống thanh toán để kiểm tra trạng thái thanh toán và xử lý các yêu cầu liên quan đến thanh toán.
 10. Là một nhân viên quản lý, tôi muốn có khả năng quản lý hệ thống vận chuyển và giao hàng để theo dõi và cập nhật trạng thái vận chuyển của các đơn hàng.
 ### Requirements
+1. Quản lý sản phẩm:
+* Cho phép thêm, sửa, xóa sản phẩm.
+* Quản lý thông tin sản phẩm bao gồm tên, mô tả, hình ảnh, giá cả và số lượng tồn kho.
+* Hỗ trợ danh mục sản phẩm và tìm kiếm sản phẩm theo danh mục.
+2. Quản lý đơn hàng:
+* Hiển thị danh sách đơn hàng với thông tin chi tiết như mã đơn hàng, thông tin khách hàng, sản phẩm, số lượng, giá cả, tình trạng đơn hàng và ngày đặt hàng.
+* Cho phép xác nhận, huỷ đơn hàng và cập nhật tình trạng giao hàng.
+* Tạo phiếu giao hàng và thông tin vận chuyển.
+3. Quản lý khách hàng:
+* Quản lý thông tin khách hàng bao gồm tên, địa chỉ, số điện thoại và email.
+* Hiển thị lịch sử đặt hàng của khách hàng.
+* Gửi thông báo và cập nhật đơn hàng cho khách hàng qua email hoặc tin nhắn.
+4. Quản lý  danh mục:
+* Thêm, sửa, xóa danh mục sản phẩm.
+* Tùy chọn hiển thị sản phẩm theo thương hiệu hoặc danh mục.
+5. Quản lý chương trình khuyến mãi:
+* Thêm, sửa, xóa chương trình khuyến mãi và giảm giá sản phẩm.
+* Xác định thời gian áp dụng và mức giảm giá.
+6. Quản lý bình luận và đánh giá:
+* Hiển thị và quản lý bình luận và đánh giá sản phẩm từ khách hàng.
+* Cho phép phản hồi và xóa bình luận không phù hợp.
+7. Quản lý phiếu nhập hàng:
+* Ghi nhận thông tin phiếu nhập hàng từ nhà cung cấp.
+* Cập nhật số lượng hàng hóa và giá cả.
+8. Quản lý vận chuyển:
+* Quản lý thông tin vận chuyển hàng từ kho đến khách hàng.
+* Ghi nhận thông tin phương tiện vận chuyển và cập nhật tình trạng giao hàng.
 
 <table>
   <tr>
