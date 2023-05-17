@@ -1,4 +1,4 @@
-#Các hoạt động chính của nghiệp vụ mua đồ thể thao online:
+# Các hoạt động chính của nghiệp vụ mua đồ thể thao online:
 - Khách hàng đăng nhập vào hệ thống và chọn sản phẩm muốn mua:
 
 - Khách hàng chọn kích cỡ và màu sản phẩm:
