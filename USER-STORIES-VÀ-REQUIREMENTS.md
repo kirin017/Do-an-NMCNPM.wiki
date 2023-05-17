@@ -74,19 +74,16 @@
 * Quản lý thông tin khách hàng bao gồm tên, địa chỉ, số điện thoại và email.
 * Hiển thị lịch sử đặt hàng của khách hàng.
 * Gửi thông báo và cập nhật đơn hàng cho khách hàng qua email hoặc tin nhắn.
-4. Quản lý  danh mục:
-* Thêm, sửa, xóa danh mục sản phẩm.
-* Tùy chọn hiển thị sản phẩm theo thương hiệu hoặc danh mục.
-5. Quản lý chương trình khuyến mãi:
+4. Quản lý chương trình khuyến mãi:
 * Thêm, sửa, xóa chương trình khuyến mãi và giảm giá sản phẩm.
 * Xác định thời gian áp dụng và mức giảm giá.
-6. Quản lý bình luận và đánh giá:
+5. Quản lý bình luận và đánh giá:
 * Hiển thị và quản lý bình luận và đánh giá sản phẩm từ khách hàng.
 * Cho phép phản hồi và xóa bình luận không phù hợp.
-7. Quản lý hệ thống thanh toán:
+6. Quản lý hệ thống thanh toán:
 * Ghi nhận thông tin thanh toán.
 * Thêm, xóa, cập nhật thông tin thanh toán.
-8. Quản lý vận chuyển:
+7. Quản lý vận chuyển:
 * Quản lý thông tin vận chuyển hàng từ kho đến khách hàng.
 * Ghi nhận thông tin phương tiện vận chuyển và cập nhật tình trạng giao hàng.
 
