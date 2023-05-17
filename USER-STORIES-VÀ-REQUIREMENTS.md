@@ -38,17 +38,15 @@
 8. Theo dõi đơn hàng:
   * Hệ thống cần cung cấp mã đơn hàng để người dùng có khả năng theo dõi trạng thái giao hàng và dự kiến thời gian nhận hàng.
 9. Liên hệ và hỗ trợ khách hàng:
-  * Hệ thống cần cung cấp chức năng tương tác và hỗ trợ trực tuyến qua chat hoặc email để khách
-10. Liên hệ và hỗ trợ khách hàng:
   * Hệ thống cần có chức năng tương tác và hỗ trợ trực tuyến, bao gồm hệ thống chat trực tiếp hoặc hỗ trợ qua email để khách hàng có thể gửi câu hỏi, yêu cầu hỗ trợ hoặc khiếu nại.
   * Người dùng có thể liên hệ và nhận được hỗ trợ nhanh chóng từ nhân viên hỗ trợ thông qua chat trực tiếp hoặc qua email.
-11. Thiết kế giao diện hấp dẫn:
+10. Thiết kế giao diện hấp dẫn:
   * Giao diện người dùng cần được thiết kế một cách hấp dẫn, thể hiện đúng thương hiệu của cửa hàng và tạo niềm tin cho khách hàng.
   * Người dùng cảm thấy thu hút và tin tưởng vào trang web dựa trên thiết kế giao diện hấp dẫn.
-12. Quản lý thông tin đơn hàng và lịch sử mua hàng:
+11. Quản lý thông tin đơn hàng và lịch sử mua hàng:
   * Hệ thống cần có khả năng thu thập dữ liệu và thông tin khách hàng để phục vụ cho việc phân tích, tối ưu trải nghiệm mua hàng và cung cấp thông tin chi tiết về đơn hàng và lịch sử mua hàng cho khách hàng.
   * Người dùng có thể xem thông tin chi tiết về đơn hàng đã đặt và lịch sử mua hàng trên tài khoản cá nhân của mình.
-13. Tạo tài khoản cá nhân:
+12. Tạo tài khoản cá nhân:
   * Hệ thống cần cung cấp chức năng tạo tài khoản cá nhân và đăng nhập tài khoản cho khách hàng, cho phép quản lý thông tin cá nhân, địa chỉ giao hàng và xem lịch sử mua hàng.
   * Người dùng có thể tạo tài khoản riêng để quản lý thông tin cá nhân và tiện lợi trong quá trình mua sắm.
 # User stories và requirements cho nhân viên bán hàng
