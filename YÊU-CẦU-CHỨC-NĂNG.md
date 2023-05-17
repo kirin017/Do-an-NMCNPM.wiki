@@ -14,4 +14,3 @@
 Cho phép cập nhật đánh giá, số lượng mua, tồn kho của của sản phẩm
 
 ### Admin
-# Yêu cầu phi chức năng
