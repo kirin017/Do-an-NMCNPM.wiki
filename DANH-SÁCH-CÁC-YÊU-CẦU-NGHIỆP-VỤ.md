@@ -49,3 +49,12 @@
      <td></td
    </tr>
 </table>
+
+# Danh sách các biểu mẫu và quy định
+
+## Yêu cầu lập danh sách sản phẩm
+## Yêu cầu tra cứu sản phẩm
+## Yêu cầu tạo đơn hàng
+## Yêu cầu cập nhật trạng thái đơn hàng
+## Yêu cầu lập báo cáo tháng
+## Yêu cầu thay đổi quy định
