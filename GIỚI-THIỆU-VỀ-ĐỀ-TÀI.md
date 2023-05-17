@@ -8,7 +8,6 @@
 - Ngoài ra, CNTT và phát triển phần mềm cũng đóng vai trò quan trọng trong việc thúc đẩy sự đổi mới và sáng tạo. Các công ty công nghệ và các nhà phát triển phần mềm không ngừng tạo ra những sản phẩm và dịch vụ mới, từ ứng dụng di động độc đáo cho đến nền tảng trực tuyến tiện ích và trải nghiệm thực tế ảo. Việc phát triển phần mềm cũng mở ra cơ hội kinh doanh và khởi nghiệp. Ngày nay, việc xây dựng một ứng dụng hoặc dịch vụ phụ thuộc vào công nghệ và phát triển phần mềm trở nên dễ dàng hơn bao giờ hết. Các startup công nghệ đã và đang phát triển các giải pháp đột phá, từ ứng dụng thương mại điện tử cho đến các nền tảng trao đổi tiền điện tử.
 - Qua thời gian học tập, nghiên cứu và lĩnh hội các kiến thức được học trên lớp, chúng em nhận thấy rằng, để quản lý được các công việc như lĩnh vực quản lý kinh doanh, quản lý về các thủ tục hành chính, quản lý tài sản của một công ty, ... thì cần một công cụ giúp xử lý các công việc đó một cách hiệu quả, tiết kiệm thời gian và chính xác nhất. Vì vậy, chúng em chọn đề tài xây dựng phần mềm quản lý cửa hàng bán đồ thể thao là đề tài báo cáo cho đồ án cho môn học này.
 # Yêu cầu chung của phần mềm
-Khi tạo ra một phần mềm, có một số yêu cầu quan trọng mà bạn nên xem xét:
 
 1. Yêu cầu chức năng: Định rõ những gì phần mềm cần làm và những tính năng nào cần có. Xác định các yêu cầu cụ thể và mô tả chính xác chức năng mà phần mềm phải thực hiện.
 
