@@ -22,7 +22,7 @@
 - Xác định yêu câu của phần mềm : Bao gồm Phân tích khả năng, quy mô thực hiện, các chức năng chính - phụ.
 - Tìm hiểu, phân tích quy trình nghiệp vụ, các nghiệp vụ cần phải xử lý đảm bảo tính chính xác, đảm bảo tốc độ xử lý và khả năng nâng cấp trong tương lai
 ### Triển khai, phân công nhiệm vụ
-- Họp Microsoft Teams (27/4)
+- Họp Microsoft Teams (07/5)
 
 ![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/1c06528d-789b-496d-8af6-faa4c0293ee6)
 
