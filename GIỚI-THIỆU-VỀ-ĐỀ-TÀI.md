@@ -51,6 +51,8 @@ Mục tiêu cuối cùng là tạo ra một phần mềm bán hàng hiệu quả
 
 - Người dùng ở mọi lứa tuổi, đặc biệt là thanh niên độ tuổi từ 16-30 tuổi.
 
-- Người chơi thể thao, có nhu cầu vận động, thể dục.
+- Vận động viên thể thao chuyên nghiệp, nghiệp dư.
+
+- Người chơi thể thao, có nhu cầu vận động, thể dục thường xuyên.
 
 - Người trẻ theo đuổi xu hướng thời trang năng động, cá tính.
