@@ -8,7 +8,27 @@
 - Ngoài ra, CNTT và phát triển phần mềm cũng đóng vai trò quan trọng trong việc thúc đẩy sự đổi mới và sáng tạo. Các công ty công nghệ và các nhà phát triển phần mềm không ngừng tạo ra những sản phẩm và dịch vụ mới, từ ứng dụng di động độc đáo cho đến nền tảng trực tuyến tiện ích và trải nghiệm thực tế ảo. Việc phát triển phần mềm cũng mở ra cơ hội kinh doanh và khởi nghiệp. Ngày nay, việc xây dựng một ứng dụng hoặc dịch vụ phụ thuộc vào công nghệ và phát triển phần mềm trở nên dễ dàng hơn bao giờ hết. Các startup công nghệ đã và đang phát triển các giải pháp đột phá, từ ứng dụng thương mại điện tử cho đến các nền tảng trao đổi tiền điện tử.
 - Qua thời gian học tập, nghiên cứu và lĩnh hội các kiến thức được học trên lớp, chúng em nhận thấy rằng, để quản lý được các công việc như lĩnh vực quản lý kinh doanh, quản lý về các thủ tục hành chính, quản lý tài sản của một công ty, ... thì cần một công cụ giúp xử lý các công việc đó một cách hiệu quả, tiết kiệm thời gian và chính xác nhất. Vì vậy, chúng em chọn đề tài xây dựng phần mềm quản lý cửa hàng bán đồ thể thao là đề tài báo cáo cho đồ án cho môn học này.
 # Yêu cầu chung của phần mềm
-...
+Khi tạo ra một phần mềm, có một số yêu cầu quan trọng mà bạn nên xem xét:
+
+1. Yêu cầu chức năng: Định rõ những gì phần mềm cần làm và những tính năng nào cần có. Xác định các yêu cầu cụ thể và mô tả chính xác chức năng mà phần mềm phải thực hiện.
+
+2. Yêu cầu phi chức năng: Bên cạnh chức năng, đảm bảo rằng phần mềm đáp ứng các yêu cầu phi chức năng như hiệu năng, bảo mật, độ tin cậy và sự bảo vệ quyền riêng tư.
+
+3. Giao diện người dùng: Thiết kế giao diện người dùng thân thiện, trực quan và dễ sử dụng. Đảm bảo rằng người dùng có thể tương tác với phần mềm một cách dễ dàng và hiệu quả.
+
+4. Tương thích: Đảm bảo phần mềm tương thích với các hệ điều hành, trình duyệt, thiết bị và các yêu cầu kỹ thuật khác mà người dùng sẽ sử dụng.
+
+5. Bảo mật: Bảo vệ phần mềm trước các lỗ hổng bảo mật và tấn công. Áp dụng các biện pháp bảo mật như mã hóa dữ liệu, xác thực người dùng và quản lý quyền truy cập.
+
+6. Tính mở rộng: Thiết kế phần mềm sao cho dễ dàng mở rộng và thích ứng với các yêu cầu và thay đổi trong tương lai.
+
+7. Hiệu năng: Đảm bảo rằng phần mềm hoạt động một cách hiệu quả và đáp ứng được yêu cầu về thời gian đáp ứng và xử lý dữ liệu.
+
+8. Kiểm thử và gỡ lỗi: Tiến hành kiểm thử toàn diện để phát hiện và khắc phục các lỗi và sự cố có thể xảy ra trong quá trình sử dụng phần mềm.
+
+9. Tài liệu và hướng dẫn: Cung cấp tài liệu hướng dẫn và hỗ trợ cho người dùng và nhà phát triển, bao gồm tài liệu hướng dẫn sử dụng, tài liệu kỹ thuật và tài liệu triển khai.
+
+10. Bảo trì và nâng cấp: Đảm bảo có kế hoạch bảo trì và nâng cấp để duy trì tính ổn định và cải thiện phần mềm trong quá trình sử dụng.
 # Mục tiêu của phần mềm
 
 # Đối tượng người dùng
