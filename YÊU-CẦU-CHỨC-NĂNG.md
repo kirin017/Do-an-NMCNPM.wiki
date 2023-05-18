@@ -1,7 +1,7 @@
 # Yêu cầu chức năng
 ### User
 1. Chức năng tìm kiếm:
-*	Người dùng truy cập trang web bán hàng và thấy một thanh tìm kiếm ở góc trên cùng của trang.
+- Người dùng truy cập trang web bán hàng và thấy một thanh tìm kiếm ở góc trên cùng của trang.
 *	Người dùng gõ từ khóa vào thanh tìm kiếm nhấp vào nút tìm kiếm.
 *	Hệ thống xử lý yêu cầu tìm kiếm và hiển thị kết quả tìm kiếm dựa trên từ khóa nhập vào.
 *	Trang web hiển thị một danh sách các sản phẩm liên quan đến từ khóa, bao gồm các sản phẩm có tên hoặc mô tả chứa từ khóa đó.
