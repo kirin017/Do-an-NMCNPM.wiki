@@ -8,7 +8,7 @@
    </tr>
    <tr>    
       <td>1</td>
-      <th>Lập danh sách sản phẩm</th>
+      <th>Cập nhật danh sách sản phẩm</th>
      <td>BM1</td>
      <td>QĐ1</td>
      <td></td>
@@ -52,7 +52,7 @@
 
 # Danh sách các biểu mẫu và quy định
 
-## Yêu cầu lập danh sách sản phẩm
+## Yêu cầu cập nhật danh sách sản phẩm
 - Biểu mẫu 1:
 
 <table>
@@ -260,7 +260,7 @@
    </tr>
    <tr>    
       <td>1</td>
-      <th>Lập danh sách sản phẩm</th>
+      <th>Cập nhật danh sách sản phẩm</th>
      <td>Cung cấp thông tin về danh sách sản phẩm</td>
      <td>Kiểm tra quy định và ghi nhận</td>
      <td>Cho phép hủy và cập nhật danh sách sản phẩm</td>
