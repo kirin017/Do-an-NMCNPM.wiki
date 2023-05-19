@@ -1,4 +1,5 @@
 # I. Khảo sát dự án
+### Thời gian thực hiện : 27/4 - 4/5
 ### Yêu cầu : 
 -  Tìm hiểu, khảo sát các yêu cầu của đề cương môn học, tham khảo các tài liệu liên quan
 - Chọn đề tài dựa trên sự thống nhất của các thành viên trong nhóm
@@ -17,6 +18,7 @@
 - User stories hoàn chỉnh
 - Sử dụng các frameworks : ReactJS, MySQL để phục cho việc xây dựng web app
 # II. Phân tích hệ thống
+### Thời gian thực hiện : 7/5 - 15/5
 ### Yêu cầu : 
 - Xác định rõ ràng các requirements dựa trên user stories
 - Xác định yêu câu của phần mềm : Bao gồm Phân tích khả năng, quy mô thực hiện, các chức năng chính - phụ.
