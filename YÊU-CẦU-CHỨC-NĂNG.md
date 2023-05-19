@@ -157,22 +157,33 @@
 *	Nếu thông tin đăng nhập không chính xác, trang web hiển thị thông báo lỗi và yêu cầu người dùng nhập lại thông tin đăng nhập.
 
 ### Nhân viên bán hàng ([Requirements](https://github.com/kirin017/Do-an-NMCNPM/wiki/USER-STORIES-V%C3%80-REQUIREMENTS#user-stories-1))
-1. Chức năng quản lí sản phẩm ()
+1. Chức năng quản lí sản phẩm 
+
+Truy cập vào menu quản lí sản phẩm và nhấp vào các nút tương ứng để thêm, xóa, sửa các sản phẩm
 * Cho phép thêm, xoá, sửa các sản phẩm
 * * Mỗi lần chỉ được thêm một sản phẩm.
 * * Thêm sản phẩm gồm: Thêm tên sản phẩm, hình ảnh minh họa sản phẩm, giá sản phẩm, size, số lượng tồn kho.
 * Xóa sản phẩm: Xóa toàn bộ thông tin sản phẩm.
 * Cập nhật sản phẩm: cho phép cập nhật thông tin sản phẩm, giá cả, khuyến mãi.
 2. Chức năng quản lí đơn hàng
+
+Truy cập vào Quản lí đơn hàng trong thanh MENU để vào phần chức năng quản lí đơn hàng: nháy vào nút hiển thị danh sách đơn hàng để hiển thị đơn hàng trong ngày, sử dụng chức năng lọc để lọc ra các đơn hàng theo từng thời điểm.
 * Cho phép xem thông tin danh sách các đơn hàng, chi tiết từng đơn hàng: ngày đặt, sản phẩm đặt, thông tin người đặt, hình thức thanh toán, trạng thái đơn hàng.
 * Cho phép lọc các đơn hàng theo danh mục sản phẩm, chi tiết từng sản phẩm, ngày tháng mua.
-* Cho phép hủy đơn hàng khi được yêu cầu.
+* Cho phép hủy đơn hàng khi được yêu cầu.( Chỉ những đơn hàng đang có trạng thái đang xử lí mới được phép hủy, vào đơn hàng cần hủy nháy nút hủy đơn hàng và xác nhận để hủy đơn hàng khi được khách yêu cầu)
 3. Chức năng quản lí khách hàng
+
 * Cho phép xem thông tin các khách hàng gồm: họ tên, địa chỉ, sđt,tra cứu lịch sử mua hàng.
+* Truy cập mục Quản lí khách hàng trên MENU để vào chức năng quản lí khách hàng.
+* Khi vào sẽ hiển thị danh sách khách hàng sắp xếp theo bảng chứ cái.
+* Chức năng lọc khách hàng cho phép lọc khách hàng theo từng ngày, từng sản phẩm.
+* Chức năng tìm kiếm để tìm kiếm khách hàng theo tên, sản phẩm.
 4. Quản lí chương trình khuyến mãi
 * Thêm, xóa chương trình khuyến mãi cho từng sản phẩm dưới hình thức giảm giá, tặng quà kèm theo.
 * Thêm và xác định thời gian áp dụng khuyến mãi.
+Vào 
 5. Chức năng quản lí bình luận và đánh giá
+* Hiển thị các bình luận mới nhất, nháy vào sẽ truy cập đến trang web chứa sản phẩm khách hàng đang cần giải đáp và nhập vào ô trả lời để có thể tương tác với khách hàng.
 * Cho phép tương tác trả lời bình luận của khách hàng.
 * Cho phép xem cấc thông tin khách hàng.
 6. Chức năng quản lý hệ thống thanh toán
@@ -183,12 +194,15 @@
 * Trạng thái vận chuyển đến khách hàng.( đã thành công, chưa thành công)
 
 ### Admin ([Requirements](https://github.com/kirin017/Do-an-NMCNPM/wiki/USER-STORIES-V%C3%80-REQUIREMENTS#requirements-1))
+
+#### Vào phần MENU ở trang chủ và truy cập vào mục Dành cho ADMIN để vào, đăng nhập với tài khoản mật khẩu được cấp để truy cập.
 1. Chức năng quản lí nhân viên
+* Vào phần chức năng quản lí nhân viên ở mục MENU sử dụng các nút tương ứng để thao tác
 * Thêm, xóa, cập nhập thông tin của nhân viên.
 * Thông tin nhân viên gồm: Họ tên, ngày sinh, giới tính, sđt, quê quán, giấy tờ tùy thân.
 * Thông tin ca làm của nhân viên.
 * Thông tin về lương của nhân viên
-2. Chức năng quản lí doanh mục sản phẩm
+2. Chức năng quản lí danh mục sản phẩm
 * Thêm, xóa, sửa cập nhật doanh mục sản phẩm: thêm doanh mục sản phẩm mới vào phần menu sản phẩm
 3. Chức năng quản lí thông tin sản phẩm
 * Cập nhật thông tin, giá cả, khuyến mãi, kho hàng của sản phẩm.
