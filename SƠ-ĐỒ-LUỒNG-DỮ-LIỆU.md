@@ -2,7 +2,7 @@
 <img width="396" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/c5238236-faae-4ef9-83f9-9721f66213ad">
 
 * Mô tả các luồng dữ liệu:
-   * D1: Thông tin về Danh sách các sản phẩm (Tên sản phẩm, Loại sản phẩm, Giá tiền, Hình ảnh)
+   * D1: Thông tin về Danh sách các sản phẩm (Tên sản phẩm, Loại sản phẩm, Giá sản phẩm, Tình trạng, Hình ảnh)
    * D2: Không có
    * D3: Danh sách các Loại sản phẩm
    * D4: D1
@@ -41,7 +41,7 @@
 <img width="396" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/36f33274-5e57-4237-8b1f-8f55808984fb">
 
 * Mô tả các luồng dữ liệu:
-   * D1: Thông tin đơn hàng (Tên người nhận, Số điện thoại, Địa chỉ, Tỉnh Huyện, Xã, Phương thức thanh toán, Ghi chú, Danh sách sản phẩm)
+   * D1: Thông tin đơn hàng (Mã đơn hàng, Tên người nhận, Số điện thoại, Địa chỉ, Tỉnh, Huyện, Xã, Phương thức thanh toán, Ghi chú, Danh sách sản phẩm)
    * D2: Không có
    * D3: Phí giao hàng, ngày đặt đơn
    * D4: D1
@@ -79,7 +79,7 @@
    * B3: Đọc D3 từ bộ nhớ phụ
    * B4: Kiểm tra xem người dùng có phải nhân viên của nhà hàng nhận hay không?
    * B5: Nếu không thỏa điều kiện nhảy xuống B12
-   * B6: Kiểm tra xem đơn hàng có trong 5 trạng thái (nháp, đã đặt, đã xác nhận, đã giao, đã hủy) hay không?
+   * B6: Kiểm tra xem đơn hàng có trong 5 trạng thái (đã đặt, đã xác nhận, đã giao, đã hủy) hay không?
    * B7: Nếu không thỏa điều kiện nhảy xuống B12
    * B8: Cập nhật trạng thái đơn hàng
    * B9: Lưu D4 xuống bộ nhớ
