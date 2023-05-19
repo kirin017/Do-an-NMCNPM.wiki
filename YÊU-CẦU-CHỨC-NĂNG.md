@@ -1,5 +1,5 @@
 # Yêu cầu chức năng
-### User
+### User ([Requirements](https://github.com/kirin017/Do-an-NMCNPM/wiki/USER-STORIES-V%C3%80-REQUIREMENTS#user-stories-1))
 1. Chức năng tìm kiếm:
 - Người dùng truy cập trang web bán hàng và thấy một thanh tìm kiếm ở góc trên cùng của trang.
 *	Người dùng gõ từ khóa vào thanh tìm kiếm nhấp vào nút tìm kiếm.
