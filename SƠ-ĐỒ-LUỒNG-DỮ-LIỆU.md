@@ -2,9 +2,9 @@
 <img width="396" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/be28506e-7a87-4519-926d-29682e4d303b">
 
 * Mô tả các luồng dữ liệu:
-   * D1: Thông tin về Danh sách các món ăn (Tên món ăn, Loại món ăn, Đơn giá món, Calo, Đề xuất, Tình trạng, Hình ảnh)
+   * D1: Thông tin về Danh sách các sản phẩm (Tên sản phẩm, Loại sản phẩm, Giá tiền, Hình ảnh)
    * D2: Không có
-   * D3: Danh sách các Loại món ăn, Đề xuất và Tình trạng tương ứng
+   * D3: Danh sách các Loại sản phẩm, Đề xuất và Tình trạng tương ứng
    * D4: D1
    * D5: D4
    * D6: Không có
@@ -45,7 +45,7 @@
 * Mô tả các luồng dữ liệu:
    * D1: Thông tin đơn hàng (Tên người nhận, Số điện thoại, Địa chỉ, Tỉnh Huyện, Xã, Phương thức thanh toán, Ghi chú, Danh sách sản phẩm)
    * D2: Không có
-   * D3: Danh sách nhà hàng, khuyến mãi, phí giao hàng, ngày đặt đơn
+   * D3: Phí giao hàng, ngày đặt đơn
    * D4: D1
    * D5: D4
    * D6: D5
@@ -53,19 +53,17 @@
    * B1: Nhận D1 từ người dùng
    * B2: Kết nối cơ sở dữ liệu
    * B3: Đọc D3 từ bộ nhớ phụ
-   * B4: Kiểm tra xem có nhà hàng còn mở cửa trong vòng bán kính 5km hay không
+   * B4: Kiểm tra xem phương thức thanh toán có nằm trong 2 phương thức (tiền mặt, thẻ) hay không?
    * B5: Nếu không thõa điều kiện chuyển xuống B15
-   * B6: Kiểm tra xem phương thức thanh toán có nằm trong 2 phương thức (tiền mặt, thẻ) hay không?
-   * B7: Nếu không thõa điều kiện chuyển xuống B15
-   * B8: Kiểm tra có khuyến mãi ở thời điểm hiện tại hay không 
-   * B9: Nếu không thì giá trị khuyến mãi tại thời điểm đặt là 0
-   * B10: Tính tổng giá từng món (Tổng giá = (Số lượng * đơn giá món) * (1 - giá trị khuyến mãi tại thời điểm đặt))
-   * B11: Tính tổng giá trị đơn hàng (Tổng cộng = Tổng giá + Phí giao hàng)
-   * B12: Lưu D4 xuống bộ nhớ
-   * B13: Xuất D5 ra màn hình
-   * B14: Trả D6 cho người dùng
-   * B15: Đóng kết nối cơ sở dữ liệu
-   * B16: Kết thúc
+   * B6: Kiểm tra có khuyến mãi ở thời điểm hiện tại hay không 
+   * B7: Nếu không thì giá trị khuyến mãi tại thời điểm đặt là 0
+   * B8: Tính tổng giá từng sản phẩm (Tổng giá = (Số lượng * giá sản phẩm) * (1 - giá trị khuyến mãi tại thời điểm đặt))
+   * B9: Tính tổng giá trị đơn hàng (Tổng cộng = Tổng giá + Phí giao hàng)
+   * B10: Lưu D4 xuống bộ nhớ
+   * B11: Xuất D5 ra màn hình
+   * B12: Trả D6 cho người dùng
+   * B13: Đóng kết nối cơ sở dữ liệu
+   * B14: Kết thúc
 
 # Sơ đồ luồng cho yêu cầu cập nhật trạng thái đơn hàng
 <img width="399" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/f640612b-d25a-4969-a92f-c891e8bb49e6">
