@@ -1,10 +1,10 @@
 # Sơ đồ luồng cho yêu cầu nhập danh sách sản phẩm
-<img width="396" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/be28506e-7a87-4519-926d-29682e4d303b">
+<img width="396" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/c5238236-faae-4ef9-83f9-9721f66213ad">
 
 * Mô tả các luồng dữ liệu:
    * D1: Thông tin về Danh sách các sản phẩm (Tên sản phẩm, Loại sản phẩm, Giá tiền, Hình ảnh)
    * D2: Không có
-   * D3: Danh sách các Loại sản phẩm, Đề xuất và Tình trạng tương ứng
+   * D3: Danh sách các Loại sản phẩm
    * D4: D1
    * D5: D4
    * D6: Không có
@@ -12,14 +12,12 @@
    * B1: Nhận D1 từ người dùng
    * B2: Kết nối cơ sở dữ liệu
    * B3: Đọc D3 từ bộ nhớ phụ
-   * B4: Kiểm tra Loại món ăn (D1) có thuộc danh sách Loại món ăn (D3) hay không?
-   * B5: Kiểm tra dạng Đề xuất (D1) có thuộc danh sách Đề xuất (D3) hay không?
-   * B6: Kiểm tra Tình trạng (D1) có thuộc danh sách loại Tình trạng (D3) hay không?
-   * B7: Nếu không thỏa điều kiện trên thì nhảy sang B10
-   * B8: Lưu D4 xuống bộ nhớ
-   * B9: Xuất D5 ra màn hình 
-   * B10: Đóng kết nối cơ sở dữ liệu
-   * B11: Kết thúc
+   * B4: Kiểm tra Loại sản phẩm (D1) có thuộc danh sách Loại sản phẩm (D3) hay không?
+   * B5: Nếu không thỏa điều kiện trên thì nhảy sang B8
+   * B6: Lưu D4 xuống bộ nhớ và cơ sở dữ liệu
+   * B7: Xuất D5 ra màn hình 
+   * B8: Đóng kết nối cơ sở dữ liệu
+   * B9: Kết thúc
 
 # Sơ đồ luồng cho yêu cầu tra cứu sản phẩm
 <img width="404" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/aaa4800c-4e47-4166-bcbb-b4553ec7b01d">
