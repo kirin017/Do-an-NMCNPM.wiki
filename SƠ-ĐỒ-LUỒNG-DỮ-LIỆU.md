@@ -1,5 +1,5 @@
-# Sơ đồ luồng cho yêu cầu nhập danh sách sản phẩm
-<img width="396" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/c5238236-faae-4ef9-83f9-9721f66213ad">
+# Sơ đồ luồng cho yêu cầu cập nhật danh sách sản phẩm
+<img width="440" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/463c4913-1735-4023-8419-80554bb84148">
 
 * Mô tả các luồng dữ liệu:
    * D1: Thông tin về Danh sách các sản phẩm (Tên sản phẩm, Loại sản phẩm, Giá sản phẩm, Tình trạng, Hình ảnh)
@@ -12,12 +12,13 @@
    * B1: Nhận D1 từ người dùng
    * B2: Kết nối cơ sở dữ liệu
    * B3: Đọc D3 từ bộ nhớ phụ
-   * B4: Kiểm tra Loại sản phẩm (D1) có thuộc danh sách Loại sản phẩm (D3) hay không?
-   * B5: Nếu không thỏa điều kiện trên thì nhảy sang B8
-   * B6: Lưu D4 xuống bộ nhớ và cơ sở dữ liệu
-   * B7: Xuất D5 ra màn hình 
-   * B8: Đóng kết nối cơ sở dữ liệu
-   * B9: Kết thúc
+   * B4: Kiểm tra xem người dùng có phải là nhân viên hay admin hay không? Nếu không thì nhảy sang B9
+   * B5: Kiểm tra Loại sản phẩm (D1) có thuộc danh sách Loại sản phẩm (D3) hay không?
+   * B6: Nếu không thỏa điều kiện trên thì nhảy sang B9
+   * B7: Lưu D4 xuống bộ nhớ và cơ sở dữ liệu
+   * B8: Xuất D5 ra màn hình 
+   * B9: Đóng kết nối cơ sở dữ liệu
+   * B10: Kết thúc
 
 # Sơ đồ luồng cho yêu cầu tra cứu sản phẩm
 <img width="404" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/aaa4800c-4e47-4166-bcbb-b4553ec7b01d">
