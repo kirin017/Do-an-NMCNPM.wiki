@@ -17,7 +17,7 @@
       <td>2</td>
       <th>Tra cứu sản phẩm</th>
      <td>BM2</td>
-     <td>QĐ2</td>
+     <td></td>
      <td></td
    </tr>
    <tr>    
@@ -44,7 +44,7 @@
    <tr>    
       <td>6</td>
       <th>Thay đổi quy định</th>
-     <td>BM6</td>
+     <td></td>
      <td>QĐ6</td>
      <td></td
    </tr>
