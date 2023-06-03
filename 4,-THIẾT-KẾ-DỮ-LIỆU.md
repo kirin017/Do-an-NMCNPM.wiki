@@ -1,5 +1,5 @@
 ## Sơ đồ cơ sở dữ liệu
-<img width="525" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/fd715354-3531-4ec4-83f7-5df7274deab0">
+<img width="1000" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/fd715354-3531-4ec4-83f7-5df7274deab0">
 
 ## Danh Sách các bảng dữ liệu có trong sơ đồ:
 |STT|Tên bảng dữ liệu|Diễn giải|
