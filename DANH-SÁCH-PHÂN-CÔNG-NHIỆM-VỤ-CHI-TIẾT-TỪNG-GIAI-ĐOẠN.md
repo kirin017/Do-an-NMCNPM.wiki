@@ -59,6 +59,26 @@
 - Hoàn thành thiết kế sơ đồ USE CASE, các SEQUENCE DIAGRAM và ACTIVITY DIAGRAM đặc tả hệ thống chi tiết 
 - Hoàn thành thiết kế dữ liệu phù hợp với yêu cầu của phần mềm bao gồm các bảng dữ liệu và sơ đồ logic, các hàm truy vấn, thủ tục để truy xuất dữ liệu từ cơ sở dữ liệu
 
-# IV. Thiết kế giao diện
-# V. CODE và kiểm thử
-# VI. Triển khai và bảo trì
+# IV. Thiết kế giao diện, CODE và kiếm thử
+### Thời gian thực hiện : 02/6 - 24/6
+### Yêu cầu : 
+- Thông qua thông tin được thu thập từ quá trình khảo sát và phân tích hệ thống, chuyển hóa vào phần mềm, công cụ chuyển dụng để đặc tả thiết kế hệ thống chi tiết
+- Vẽ sơ đồ USE CASE : phân tích nghiệp vụ tổng quan
+- Vẽ ACTIVITY DIAGRAM, SEQUENCE DIAGRAM
+- Thiết kế dữ liệu tương ứng với từng loại yêu cầu của phần mềm để đảm bảo được tính đúng đắn và tính tiến hóa với phần mềm, có hiệu quả về mặt truy xuất và lưu trữ
+- Xác định và lập danh sách các bảng dữ liệu cần thiết cho các yêu cầu của phần mềm
+- Xây dựng sơ đồ logic cụ thể của phần mềm
+- Thiết kế cơ sở dữ liệu, các hàm truy vấn, thủ tục để truy xuất dữ liệu từ cơ sở dữ liệu
+### Triển khai, phân công nhiệm vụ
+- Họp Microsoft Teams (22/5)
+
+![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/03b9023e-c247-42ce-ba6e-8e26e1d649f7)
+
+- Phân công nhiệm vụ : 
+
+![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/83c0c0a9-a8bb-4f58-95c0-582053dbc344)
+
+### Kết quả đạt được : 
+- Hoàn thành thiết kế sơ đồ USE CASE, các SEQUENCE DIAGRAM và ACTIVITY DIAGRAM đặc tả hệ thống chi tiết 
+- Hoàn thành thiết kế dữ liệu phù hợp với yêu cầu của phần mềm bao gồm các bảng dữ liệu và sơ đồ logic, các hàm truy vấn, thủ tục để truy xuất dữ liệu từ cơ sở dữ liệu
+# V. Triển khai và bảo trì
