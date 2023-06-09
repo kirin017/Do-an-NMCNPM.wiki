@@ -59,26 +59,27 @@
 - Hoàn thành thiết kế sơ đồ USE CASE, các SEQUENCE DIAGRAM và ACTIVITY DIAGRAM đặc tả hệ thống chi tiết 
 - Hoàn thành thiết kế dữ liệu phù hợp với yêu cầu của phần mềm bao gồm các bảng dữ liệu và sơ đồ logic, các hàm truy vấn, thủ tục để truy xuất dữ liệu từ cơ sở dữ liệu
 
-# IV. Thiết kế giao diện, CODE và kiếm thử
+# IV. Thiết kế giao diện, CODE và kiểm thử
 ### Thời gian thực hiện : 02/6 - 24/6
 ### Yêu cầu : 
-- Thông qua thông tin được thu thập từ quá trình khảo sát và phân tích hệ thống, chuyển hóa vào phần mềm, công cụ chuyển dụng để đặc tả thiết kế hệ thống chi tiết
-- Vẽ sơ đồ USE CASE : phân tích nghiệp vụ tổng quan
-- Vẽ ACTIVITY DIAGRAM, SEQUENCE DIAGRAM
-- Thiết kế dữ liệu tương ứng với từng loại yêu cầu của phần mềm để đảm bảo được tính đúng đắn và tính tiến hóa với phần mềm, có hiệu quả về mặt truy xuất và lưu trữ
-- Xác định và lập danh sách các bảng dữ liệu cần thiết cho các yêu cầu của phần mềm
-- Xây dựng sơ đồ logic cụ thể của phần mềm
-- Thiết kế cơ sở dữ liệu, các hàm truy vấn, thủ tục để truy xuất dữ liệu từ cơ sở dữ liệu
+- Lập ra danh sách các màn hình khi người dùng, admin tương tác với phần mềm
+- Mô tả các đối tượng trên từng màn hình
+- Xác định những chức năng hiển thị trên từng màn hình
+- Thực hiện CODE giao diện , hoàn thành các chức năng cơ bản của website : Thiết kế giao diện trực quan và hấp dẫn, Giao diện của trang web cần phải thu hút người dùng, đồng thời đảm bảo sự trực quan và dễ sử dụng. Sắp xếp các phần tử trên trang web một cách logic, có tính thẩm mỹ và tạo cảm giác chuyên nghiệp.
+- Lựa chọn hệ quản trị cơ sở dữ liệu và cài đặt cơ sở dữ liệu cho hệ thống
+- Lựa chọn công cụ lập trình để xây dựng các modules chương trình của hệ thống
+- Lựa chọn công cụ kiểm thử, kiểm chứng các modules chức năng của hệ thống, chuyển các thiết kế thành các chương trình
+- Viết TEST CASE theo yêu cầu, cần phải rõ ràng để kiểm tra tính hiệu quả của hệ thống
+- Thực hiện và triển khai CODE
 ### Triển khai, phân công nhiệm vụ
-- Họp Microsoft Teams (22/5)
+- Họp Microsoft Teams (31/5)
 
-![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/03b9023e-c247-42ce-ba6e-8e26e1d649f7)
+![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/c2f589bf-484c-4175-9817-81c5ab9f1aff)
 
 - Phân công nhiệm vụ : 
 
-![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/83c0c0a9-a8bb-4f58-95c0-582053dbc344)
+![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/669a8ea0-a5e0-433b-aeec-fd8462539b08)
 
 ### Kết quả đạt được : 
-- Hoàn thành thiết kế sơ đồ USE CASE, các SEQUENCE DIAGRAM và ACTIVITY DIAGRAM đặc tả hệ thống chi tiết 
-- Hoàn thành thiết kế dữ liệu phù hợp với yêu cầu của phần mềm bao gồm các bảng dữ liệu và sơ đồ logic, các hàm truy vấn, thủ tục để truy xuất dữ liệu từ cơ sở dữ liệu
+- UPDATING ...
 # V. Triển khai và bảo trì
