@@ -6,7 +6,7 @@
 - Các thuộc tính mới : TenSanPham, HinhAnh, GiaTien, SoLuong
 - Thiết kế dữ liệu
 
-![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/a1920074-712b-41b0-9477-36e0453a9d52)
+<img width="322" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/9bf834cf-822a-4847-bb7d-155f78b69830">
 
 - Các thuộc tính trừu tượng : MaSanPham
 ### 4.1.1.2. Thiết kế dữ liệu với tính tiến hóa
@@ -21,7 +21,7 @@
 - Các thuộc tính trừu tượng : MaLoaiSanPham
 - Sơ đồ logic :
 
-![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/0a6fd0a9-5bdd-4f23-bb76-05a926e60862)
+<img width="503" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/027694ef-f283-4db4-bd0d-564ba7eeb250">
 
 ## 4.1.2. Xét yêu cầu nghiệp vụ tra cứu sản phẩm
 ### Thiết kế dữ liệu với tính đúng đắn:
@@ -43,7 +43,7 @@
 - Các thuộc tính trừu tượng : MaNguoiDung, MaDonHang
 - Sơ đồ logic :
 
-![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/99b0f8fb-a40e-47c6-be38-31009008faa3)
+<img width="559" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/2b3c6679-f792-4852-944f-df5b7ef88c65">
 
 ### 4.1.3.2. Thiết kế dữ liệu với tính tiến hóa
 - Quy định liên quan : QĐ3
