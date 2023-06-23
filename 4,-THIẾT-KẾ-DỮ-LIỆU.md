@@ -119,7 +119,7 @@
 ## 4.4.2 Bảng LoaiSanPham
 |STT|Thuộc tính|Kiểu dữ liệu|Ràng buộc|Diễn giải|
 |---|---|---|---|---|
-|1|MaLoaiSanPham|int|Khóa chính||
+|1|MaLoaiSanPham|int|Khóa chính|(1: Phụ kiện thể thao, 2:áo ,3: giày,4:quần |
 |2|TenLoaiSanPham|varchar(100)|||
 
 ## 4.4.3 Bảng DonHang
