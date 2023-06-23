@@ -60,7 +60,7 @@
 - Hoàn thành thiết kế dữ liệu phù hợp với yêu cầu của phần mềm bao gồm các bảng dữ liệu và sơ đồ logic, các hàm truy vấn, thủ tục để truy xuất dữ liệu từ cơ sở dữ liệu
 
 # IV. Thiết kế giao diện, CODE và kiểm thử
-### Thời gian thực hiện : 02/6 - 24/6
+### Thời gian thực hiện : 02/6 - xx/6
 ### Yêu cầu : 
 - Lập ra danh sách các màn hình khi người dùng, admin tương tác với phần mềm
 - Mô tả các đối tượng trên từng màn hình
@@ -78,7 +78,7 @@
 
 - Phân công nhiệm vụ : 
 
-![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/669a8ea0-a5e0-433b-aeec-fd8462539b08)
+![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/34c2fce5-bd05-4a4f-8e62-4a3123be4d0f)
 
 ### Kết quả đạt được : 
 - UPDATING ...
