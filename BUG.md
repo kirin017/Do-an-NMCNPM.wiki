@@ -9,4 +9,7 @@
 
 ![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/5acef381-56ed-430c-8b97-90ca21f05c37)
 
-# 2. 
+# 2. Lỗi reload page tự đăng xuất khỏi account
+- Fix : Sửa narbar
+
+![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/3cdc54db-bbdf-46b4-b870-a40ddb2a4769)
