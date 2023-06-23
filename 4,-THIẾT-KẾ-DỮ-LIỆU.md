@@ -90,7 +90,7 @@
 
 
 # 4.2 Sơ đồ logic hoàn chỉnh
-![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/eaa794b8-91d0-4051-be57-2dd2dcff4481)
+<img width="560" alt="image" src="https://github.com/kirin017/Do-an-NMCNPM/assets/131854924/fb9b7e20-cfd5-4ccd-8e07-3b76bc37285d">
 
 # 4.3 Danh Sách các bảng dữ liệu có trong sơ đồ:
 |STT|Tên bảng dữ liệu|Diễn giải|
