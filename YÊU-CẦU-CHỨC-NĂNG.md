@@ -81,7 +81,7 @@
 8. Liên hệ và hỗ trợ khách hàng:
 *	Người dùng truy cập trang web của cửa hàng và tìm thấy mục Liên hệ trên trang chủ.
 *	Người dùng nhấp vào  tùy chọn "Liên hệ " , hệ thống sẽ hiện ra các thông tin contact để người dùng có thể trao đổi thông qua contact đó
-*       Người dùng thực hiện hỏi đáp yêu cầu về các vấn đề liên quan đến shop, đội ngũ admin sẽ trả lời trong vòng 1 ngày
+- Người dùng thực hiện hỏi đáp yêu cầu về các vấn đề liên quan đến shop, đội ngũ admin sẽ trả lời trong vòng 1 ngày
 
 9. Quản lý thông tin đơn hàng và lịch sử mua hàng:
 *	Người dùng truy cập trang web của cửa hàng và đăng nhập vào tài khoản cá nhân của mình.
@@ -119,7 +119,7 @@
 *	Nếu thông tin đăng nhập chính xác, người dùng sẽ được đăng nhập vào tài khoản cá nhân của mình.
 *	Trang web xác nhận thông tin đăng nhập và chuyển người dùng đến trang tài khoản cá nhân, nơi họ có thể quản lý thông tin cá nhân, xem lịch sử mua hàng, đổi mật khẩu và thực hiện các tác vụ khác liên quan đến tài khoản cá nhân của mình.
 *	Nếu thông tin đăng nhập không chính xác, trang web hiển thị thông báo lỗi và yêu cầu người dùng nhập lại thông tin đăng nhập.
-*       Nếu người dùng quên mật khẩu, bấm vào mục quên mật khẩu, hệ thống sẽ hiện ra thông tin contact tới các admin để hỗ trợ khách hàng lấy lại mật khẩu của mình
+- Nếu người dùng quên mật khẩu, bấm vào mục quên mật khẩu, hệ thống sẽ hiện ra thông tin contact tới các admin để hỗ trợ khách hàng lấy lại mật khẩu của mình
 
 ### Nhân viên bán hàng ([Requirements](https://github.com/kirin017/Do-an-NMCNPM/wiki/USER-STORIES-V%C3%80-REQUIREMENTS#user-stories-1))
 
