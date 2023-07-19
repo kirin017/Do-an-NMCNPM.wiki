@@ -100,11 +100,11 @@
       - Nhân viên bán hàng nhận thông tin mới từ các nguồn khác nhau như nhà cung cấp, bộ phận nghiên cứu và phát triển, hoặc thông qua quan sát khách hàng và phản hồi từ thị trường
       - Nhân viên bán hàng xác định các sản phẩm cần thêm mới hoặc cần thay đổi thông tin
    - Truy cập vào hệ thống quản lý sản phẩm : Nhân viên bán hàng đăng nhập vào hệ thống quản lý sản phẩm thông qua giao diện của hệ thống
-   - Tìm kiếm và chọn sản phẩm cần cập nhật : Nhân viên bán hàng sử dụng công cụ tìm kiếm hoặc duyệt qua danh sách sản phẩm có sẵn để tìm kiếm sản phẩm cần cập nhật
+   - Tìm kiếm và chọn sản phẩm cần cập nhật : Nhân viên bán hàng duyệt qua danh sách sản phẩm có sẵn để tìm kiếm sản phẩm cần cập nhật
    - Cập nhật thông tin sản phẩm : 
       - Nhân viên bán hàng chỉnh sửa các trường thông tin liên quan đến sản phẩm(Tên sản phẩm, loại sản phẩm, giá sản phẩm, tình trạng, hình ảnh ). Thực hiện thay đổi tình trạng của đơn hàng trong trường hợp hết sản phẩm ( Tình trạng : còn, hết ) . 
       - Có thể có các hình thức đơn giản như điền thông tin trực tiếp vào các trường hoặc sử dụng giao diện đồ họa để thay đổi các thuộc tính của sản phẩm.
-      - Cập nhật sản phẩm mới gồm các thông tin đầy đủ (Tên sản phẩm, loại sản phẩm, giá sản phẩm, tình trạng, hình ảnh ), phải nhận được sự phê duyệt của admin sau đó mới có mặt trên hệ thống để thực hiện mua bán.
+      - Cập nhật sản phẩm mới gồm các thông tin đầy đủ (Tên sản phẩm, loại sản phẩm, giá sản phẩm, tình trạng, hình ảnh )
    - Xác nhận và lưu thay đổi : Nhân viên bán hàng xem lại thông tin đã cập nhật để đảm bảo tính chính xác và đầy đủ. Sau khi kiểm tra thông tin, nhân viên bán hàng lưu lại các thay đổi đã được cập nhật vào hệ thống quản lý sản phẩm.
    - Xác nhận cập nhật thành công
       - Hệ thống hiển thị thông báo xác nhận cập nhật thành công cho nhân viên bán hàng ( dựa trên quá trình phê duyệt của admin) , đồng thời hiển thị thông tin sản phẩm đã được cập nhật mới nhất.
@@ -115,8 +115,7 @@
 - Phân tích quy trình : Guest User và Member User đều có thể thực hiện chức năng tra cứu sản phẩm
    - Truy cập vào trang web : Người dùng truy cập vào trang web bán hàng thông qua trình duyệt web
    - Tìm kiếm sản phẩm : 
-      - Khách hàng sử dụng công cụ tìm kiếm của trang web để tìm những sản phẩm phù hợp với mong muốn của họ, trang web sẽ đưa ra danh sách các sản phẩm gồm thông tin đầy đủ (Tên sản phẩm, loại sản phẩm, giá sản phẩm, tình trạng, hình ảnh ). Khách hàng có thể click vào từng sản phẩm để xem thông tin chi tiết của sản phẩm bao gồm mô tả, feedback, ... Sau đó lựa chọn sản phẩm phù hợp tiến hành quá trình mua hàng
-      - Đối với các sản phẩm khách hàng tìm kiếm không có trên trang web, trang web sẽ đưa ra những đề xuất sản phẩm có tính liên quan, phục vụ cho quá trình tìm kiếm của khách hàng
+      - Khách hàng sử dụng công cụ lọc của trang web để tìm những sản phẩm phù hợp với mong muốn của họ, trang web sẽ đưa ra danh sách các sản phẩm gồm thông tin đầy đủ (Tên sản phẩm, loại sản phẩm, giá sản phẩm, tình trạng, hình ảnh ). Khách hàng có thể click vào từng sản phẩm để xem thông tin chi tiết của sản phẩm bao gồm mô tả, feedback, ... Sau đó lựa chọn sản phẩm phù hợp tiến hành quá trình mua hàng
    - Nếu người dùng quan tâm và muốn mua sản phẩm, họ có thể thêm sản phẩm vào giỏ hàng trên trang web. Người dùng có thể tiếp tục duyệt các sản phẩm khác trên trang web và lựa chọn thêm vào giỏ hàng hoặc tiến hành thanh toán nếu muốn hoàn tất giao dịch.
 ## Yêu cầu tạo đơn hàng
 - Biểu mẫu 3:
@@ -171,7 +170,7 @@
 </table>
 
 - Quy định 3:
-   - QĐ3: Mỗi người dùng có một sổ địa chỉ lưu danh sách tên, số điện thoại, địa chỉ, tỉnh huyện, xã nơi nhận hàng. Khi đặt đơn thì tổng giá = (số lượng * đơn giá sản phẩm) * (1 – giá trị khuyến mãi tại thời điểm đặt) + Phí giao hàng. Giá trị khuyến mãi chỉ có thể lớn hơn 0 và nhỏ hơn 1, không được có 2 khuyến mãi ở cùng thời điểm. Có 2 phương thức thanh toán (tiền mặt, thẻ). 
+   - QĐ3: Mỗi người dùng có một sổ địa chỉ lưu danh sách tên, số điện thoại, địa chỉ, tỉnh huyện, xã nơi nhận hàng. Khi đặt đơn thì tổng giá = (số lượng * đơn giá sản phẩm) * (1 – giá trị khuyến mãi tại thời điểm đặt) + Phí giao hàng. Giá trị khuyến mãi chỉ có thể lớn hơn 0 và nhỏ hơn 1, không được có 2 khuyến mãi ở cùng thời điểm. Phương thức thanh toán bằng tiền mặt. 
 - Phân tích quy trình : Tạo đơn hàng chỉ dành cho khách hàng đã có tài khoản trên hệ thống (Member User), Sau khi chọn được sản phẩm ưng ý, điều chỉnh số lượng sản phẩm và thêm các sản phẩm vào giỏ hàng, khách hàng có thể tiến tới quy trình tạo đơn hàng :
    - Thêm sản phẩm vào giỏ hàng : 
       - Khách hàng nhấp vào nút "Thêm vào giỏ hàng" để đưa sản phẩm vào giỏ hàng trên trang web.
@@ -180,7 +179,7 @@
       - Khách hàng xem lại danh sách sản phẩm trong giỏ hàng, số lượng, giá tiền, và tổng cộng.
       - Có thể chỉnh sửa số lượng sản phẩm trong giỏ hàng hoặc tiếp tục mua sắm nếu cần.
    - Tiến hành thanh toán : 
-      - Khách hàng chọn phương thức thanh toán phù hợp (thanh toán trực tuyến, thanh toán khi nhận hàng, qua ví điện tử, vv.).
+      - Khách hàng chọn phương thức thanh toán phù hợp (thanh toán khi nhận hàng).
       - Khách hàng cung cấp thông tin thanh toán như : Họ và tên, Địa chỉ, Sđt, Ghi chú,....
    - Xác nhận và hoàn tất đơn hàng : 
       - Trang web xác nhận đơn hàng đã được tạo thành công và cung cấp thông tin về đơn hàng như mã đơn hàng,ngày đặt,  danh sách sản phẩm, tổng cộng,thông tin khuyến mãi đối với đơn hàng và thông tin liên hệ, số lượng sản phẩm trên hệ thống trừ đi khi có đơn hàng gồm sản phẩm đó đặt thành công.
@@ -244,16 +243,14 @@
 </table>
 
 - Quy định 4
-   - QĐ4:  Mỗi đơn hàng được cập nhật bởi một nhân viên. Mỗi nhân viên có một mã người dùng. Một nhân viên chỉ được làm việc và cập nhật đơn hàng tại sản phẩm thuộc về nhân viên đó. Nhân viên đã nghỉ việc không được cập nhật. Có 5 loại trạng thái đơn hàng (nháp, đã đặt, đã xác nhận, đã giao, đã hủy)
+   - QĐ4:  Mỗi đơn hàng được cập nhật bởi một nhân viên. Mỗi nhân viên có một mã người dùng. Một nhân viên chỉ được làm việc và cập nhật đơn hàng tại sản phẩm thuộc về nhân viên đó. Nhân viên đã nghỉ việc không được cập nhật. Có 5 loại trạng thái đơn hàng (đang xử lý, đang vận chuyển, đã giao hàng, hủy đơn)
 - Phân tích quy trình : Nhân viên bán hàng có trách nhiệm cập nhật trạng thái đơn hàng qua hệ thống cho khách hàng đối với sản phẩm mà mình phụ trách
    - Truy cập vào hệ thống quản lý đơn hàng : Nhân viên chịu trách nhiệm quản lý đơn hàng truy cập vào hệ thống quản lý đơn hàng của trang web bán hàng
    - Tìm kiếm đơn hàng : 
-      - Nhân viên sử dụng chức năng tìm kiếm trong hệ thống để tìm đơn hàng cần cập nhật trạng thái.
-      - Có thể tìm kiếm đơn hàng dựa trên mã đơn hàng, tên khách hàng, hoặc các thông tin liên quan khác
+      - Nhân viên sử dụng lọc đơn hàng trong mục đơn hàng để tìm đơn hàng cần cập nhật trạng thái.
    - Xem thông tin chi tiết đơn hàng: Hệ thống hiển thị thông tin chi tiết về đơn hàng như mã đơn hàng, thông tin khách hàng, danh sách sản phẩm, tổng cộng, và trạng thái hiện tại của đơn hàng.
    - Cập nhật trạng thái đơn hàng:
-      - Nhân viên chọn trạng thái mới cho đơn hàng từ danh sách trạng thái có sẵn trong hệ thống. Các trạng thái thông thường có thể bao gồm :  đã đặt, đã xác nhận, đã giao, đã hủy, ...
-   - Cập nhật thông tin vận chuyển (nếu cần) : Nếu đơn hàng đang trong quá trình vận chuyển, người quản lý có thể cập nhật thông tin vận chuyển như mã vận đơn, nhà vận chuyển, ngày gửi hàng, vv.
+      - Nhân viên chọn trạng thái mới cho đơn hàng từ danh sách trạng thái có sẵn trong hệ thống. Các trạng thái thông thường có thể bao gồm :  đang xử lý, đang vận chuyển, đã giao hàng, hủy đơn
    - Khách hàng chỉ được hủy đơn đối với đơn hàng đang được xử lý, còn nếu đơn hàng đã xác nhận không được hủy
    - Nếu hủy đơn hàng, số lượng sản phẩm trên hệ thống phải được cập nhật lại
    - Lưu và xác nhận cập nhật : 
