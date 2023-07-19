@@ -183,7 +183,7 @@
       - Khách hàng chọn phương thức thanh toán phù hợp (thanh toán trực tuyến, thanh toán khi nhận hàng, qua ví điện tử, vv.).
       - Khách hàng cung cấp thông tin thanh toán như : Họ và tên, Địa chỉ, Sđt, Ghi chú,....
    - Xác nhận và hoàn tất đơn hàng : 
-      - Trang web xác nhận đơn hàng đã được tạo thành công và cung cấp thông tin về đơn hàng như mã đơn hàng,ngày đặt,  danh sách sản phẩm, tổng cộng,thông tin khuyến mãi đối với đơn hàng và thông tin liên hệ.
+      - Trang web xác nhận đơn hàng đã được tạo thành công và cung cấp thông tin về đơn hàng như mã đơn hàng,ngày đặt,  danh sách sản phẩm, tổng cộng,thông tin khuyến mãi đối với đơn hàng và thông tin liên hệ, số lượng sản phẩm trên hệ thống trừ đi khi có đơn hàng gồm sản phẩm đó đặt thành công.
       - Khách hàng có thể nhận được thông báo xác nhận đơn hàng qua email hoặc trên trang web
    - Xử lý đơn hàng:
       - Phía trang web bán hàng tiếp nhận đơn hàng và tiến hành xử lý
@@ -254,6 +254,8 @@
    - Cập nhật trạng thái đơn hàng:
       - Nhân viên chọn trạng thái mới cho đơn hàng từ danh sách trạng thái có sẵn trong hệ thống. Các trạng thái thông thường có thể bao gồm :  đã đặt, đã xác nhận, đã giao, đã hủy, ...
    - Cập nhật thông tin vận chuyển (nếu cần) : Nếu đơn hàng đang trong quá trình vận chuyển, người quản lý có thể cập nhật thông tin vận chuyển như mã vận đơn, nhà vận chuyển, ngày gửi hàng, vv.
+   - Khách hàng chỉ được hủy đơn đối với đơn hàng đang được xử lý, còn nếu đơn hàng đã xác nhận không được hủy
+   - Nếu hủy đơn hàng, số lượng sản phẩm trên hệ thống phải được cập nhật lại
    - Lưu và xác nhận cập nhật : 
       - Nhân viên lưu các thay đổi đã cập nhật vào hệ thống quản lý đơn hàng.
       - Hệ thống hiển thị thông báo xác nhận cập nhật thành công.
