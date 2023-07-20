@@ -150,7 +150,7 @@ Trong thanh MENU truy cập vào Quản lí chương trình khuyến mãi sẽ h
 1. Chức năng quản lí nhân viên, khách hàng
 * Vào phần chức năng quản lí nhân viên ở mục MENU sử dụng các nút tương ứng để thao tác
 * Thêm, xóa, cập nhập thông tin của nhân viên.
-* Thông tin nhân viên gồm: Họ tên, ngày sinh, giới tính, sđt,email, địa chỉ
+* Thông tin nhân viên gồm: Họ tên, ngày sinh, giới tính, sđt, email, địa chỉ
 2. Chức năng quản lí thông tin sản phẩm
 * Cập nhật thông tin, giá cả, khuyến mãi, kho hàng của sản phẩm.
 3. Quản lí giao diện website ( Thông qua DEV)
