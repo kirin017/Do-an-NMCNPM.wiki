@@ -65,6 +65,7 @@
 *	Nếu có bất kỳ sự không phù hợp hoặc vấn đề nào, người dùng có thể liên hệ với dịch vụ khách hàng để được hỗ trợ và giải quyết.
 *	Thông báo xác nhận đơn hàng là một bằng chứng cho việc người dùng đã hoàn tất quá trình mua hàng và sẽ được sử dụng để xác nhận và theo dõi đơn hàng trong quá trình vận chuyển và giao nhận.
 *	Người dùng có thể lưu trữ thông báo xác nhận đơn hàng hoặc in nó ra như một hồ sơ cho mục đích tham khảo hoặc khi cần liên hệ với người bán hoặc dịch vụ khách hàng.
+- Khi xác nhận đơn hàng thành công, số lượng sản phẩm trên hệ thống được cập nhật lại
 
 7. Theo dõi đơn hàng:
 *	Người dùng nhận được mã đơn hàng trong thông báo xác nhận đơn hàng hoặc thông qua email xác nhận.
@@ -77,6 +78,8 @@
 *	Nếu có bất kỳ vấn đề hoặc thắc mắc nào liên quan đến đơn hàng, người dùng có thể liên hệ với dịch vụ khách hàng để được hỗ trợ và giải quyết.
 *	Người dùng có thể tiếp tục theo dõi trạng thái đơn hàng bằng cách truy cập lại trang theo dõi đơn hàng 
 *	Khi đơn hàng đã được giao thành công, người dùng nhận được thông báo hoặc email xác nhận về việc giao hàng thành công và có thể đánh giá hoặc nhận xét về trải nghiệm mua hàng nếu cần.
+- Khách hàng chỉ được hủy đơn đối với đơn hàng đang được xử lý, còn nếu đơn hàng đã xác nhận không được hủy
+- Nếu hủy đơn hàng, số lượng sản phẩm trên hệ thống phải được cập nhật lại
 
 8. Liên hệ và hỗ trợ khách hàng:
 *	Người dùng truy cập trang web của cửa hàng và tìm thấy mục Liên hệ trên trang chủ.
