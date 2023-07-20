@@ -150,23 +150,18 @@ Trong thanh MENU truy cập vào Quản lí chương trình khuyến mãi sẽ h
 1. Chức năng quản lí nhân viên, khách hàng
 * Vào phần chức năng quản lí nhân viên ở mục MENU sử dụng các nút tương ứng để thao tác
 * Thêm, xóa, cập nhập thông tin của nhân viên.
-* Thông tin nhân viên gồm: Họ tên, ngày sinh, giới tính, sđt, quê quán, giấy tờ tùy thân.
-* Thông tin ca làm của nhân viên.
-* Thông tin về lương của nhân viên
-2. Chức năng quản lí danh mục sản phẩm
-* Thêm, xóa, sửa cập nhật doanh mục sản phẩm: thêm doanh mục sản phẩm mới vào phần menu sản phẩm
-3. Chức năng quản lí thông tin sản phẩm
+* Thông tin nhân viên gồm: Họ tên, ngày sinh, giới tính, sđt,email, địa chỉ
+2. Chức năng quản lí thông tin sản phẩm
 * Cập nhật thông tin, giá cả, khuyến mãi, kho hàng của sản phẩm.
-4. Quản lí giao diện website
+3. Quản lí giao diện website ( Thông qua DEV)
 * Cho phép sửa đổi giao diện website bán hàng: thay đổi vị trí, định dạng, màu sắc chung.
 * Cập nhật giao diện thường xuyên
-5. Quản lí thống kê và báo cáo sản phẩm
-* Vẽ và tạo biểu đồ thống kê về số lượng sản phẩm bán được, doanh thu sản phẩm, số lượng truy cập website, của từng thời điểm.
-* Biểu đồ và số liệu chi tiết và trực quan giúp dễ dàng theo dõi được quá trình mua và bán hàng.
-6. Quản lí doanh thu
+4. Quản lí thống kê và báo cáo sản phẩm
+* Bảng thống kê về số lượng sản phẩm bán được, doanh thu sản phẩm, số lượng truy cập website, của từng thời điểm.
+* Số liệu chi tiết và trực quan giúp dễ dàng theo dõi được quá trình mua và bán hàng.
+5. Quản lí doanh thu
 * Cập nhật doanh thu theo từng ngày, tuần, tháng, năm.
 * Xem được doanh thu theo từng sản phẩm, ngành hàng.
-7. Quản lí tài khoản người dùng
+6. Quản lí tài khoản người dùng
 * Xem được số lượng tài khoản người dùng.
-* Thống kê số tài khoản mới thoe từng thời điểm
-* Cấp lại tài khoản, mật khẩu cho người dùng khi quên mật khẩu(bằng SĐT, email, giấy tờ tùy thân)
+* Cấp lại tài khoản, mật khẩu cho người dùng khi quên mật khẩu(bằng SĐT, email)
