@@ -59,8 +59,8 @@
 - Hoàn thành thiết kế sơ đồ USE CASE, các SEQUENCE DIAGRAM và ACTIVITY DIAGRAM đặc tả hệ thống chi tiết 
 - Hoàn thành thiết kế dữ liệu phù hợp với yêu cầu của phần mềm bao gồm các bảng dữ liệu và sơ đồ logic, các hàm truy vấn, thủ tục để truy xuất dữ liệu từ cơ sở dữ liệu
 
-# IV. Thiết kế giao diện, CODE và kiểm thử
-### Thời gian thực hiện : 02/6 - xx/6
+# IV. Thiết kế giao diện Admin, User, Code API, hoàn thành chức năng cơ bản
+### Thời gian thực hiện : 02/6 - 30/6
 ### Yêu cầu : 
 - Lập ra danh sách các màn hình khi người dùng, admin tương tác với phần mềm
 - Mô tả các đối tượng trên từng màn hình
@@ -68,8 +68,6 @@
 - Thực hiện CODE giao diện , hoàn thành các chức năng cơ bản của website : Thiết kế giao diện trực quan và hấp dẫn, Giao diện của trang web cần phải thu hút người dùng, đồng thời đảm bảo sự trực quan và dễ sử dụng. Sắp xếp các phần tử trên trang web một cách logic, có tính thẩm mỹ và tạo cảm giác chuyên nghiệp.
 - Lựa chọn hệ quản trị cơ sở dữ liệu và cài đặt cơ sở dữ liệu cho hệ thống
 - Lựa chọn công cụ lập trình để xây dựng các modules chương trình của hệ thống
-- Lựa chọn công cụ kiểm thử, kiểm chứng các modules chức năng của hệ thống, chuyển các thiết kế thành các chương trình
-- Viết TEST CASE theo yêu cầu, cần phải rõ ràng để kiểm tra tính hiệu quả của hệ thống
 - Thực hiện và triển khai CODE
 ### Triển khai, phân công nhiệm vụ
 - Họp Microsoft Teams (31/5)
@@ -78,8 +76,38 @@
 
 - Phân công nhiệm vụ : 
 
-![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/34c2fce5-bd05-4a4f-8e62-4a3123be4d0f)
+![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/89bb38ce-a310-4b26-a888-4ad9797ccc3e)
 
 ### Kết quả đạt được : 
-- UPDATING ...
-# V. Triển khai và bảo trì
+- Xây dựng được hoàn thiện khung giao diện Admin, User
+- Thiết kế thành công cơ sở dữ liệu
+- Hoàn thành chức năng đăng nhập, đăng kí, giỏ hàng, quá trình tạo đơn hàng
+- Hoàn thành chức nằng quản lý sản phẩm phía Admin
+- Hoàn thành chức năng sửa thông tin người dùng của User
+- Giao diện quản lý tài khoản phía admin cơ bản hoàn thành
+- Giao diện thống kê báo cáo phía ADmin cơ bản hoàn thành
+- Hệ thống sản phẩm ở trang chủ bố cục rõ ràng, đẹp
+- Thiết kế thành công phần chi tiết sản phẩm
+# V. Hoàn thiện chức năng, kiểm thử phần mềm
+### Thời gian thực hiện : 12/7 - 20/7
+### Yêu cầu : 
+- Tiếp tục hoàn thiện các chức năng của Website
+- Kiểm thử phần mềm
+### Triển khai, phân công nhiệm vụ
+- Họp Microsoft Teams (12/7)
+
+![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/8b5debc0-5257-4cb6-9b5e-e812e74e2ce9)
+
+- Phân công nhiệm vụ : 
+
+![image](https://github.com/kirin017/Do-an-NMCNPM/assets/113035712/88197af8-99b0-4863-8c34-c2add9dbf2c0)
+
+### Kết quả đạt được : 
+- Hoàn thành giao diện thống kê, báo cáo
+- Hoàn thành chức năng thống kế báo cáo phía Admin
+- Hoàn thành chức năng quản lý đơn hàng, xem lịch sử mua hàng 
+- Hoàn thành chức năng quản lý tài khoản phía Admin
+- Hoàn thành chức năng quản lý sản phẩm Admin
+- Hoàn thành chức nằng quản lý khuyến mãi
+- Sủa 1 số lỗi còn tồn đọng
+- Hoàn thiện Test Case kiểm thử phần mềm
