@@ -111,3 +111,104 @@
 - Hoàn thành chức nằng quản lý khuyến mãi
 - Sủa 1 số lỗi còn tồn đọng
 - Hoàn thiện Test Case kiểm thử phần mềm
+### BẢNG PHÂN CÔNG CÔNG VIỆC
+<table>
+  <tr>   
+      <th>Công việc</th>
+      <th>Cáp Hữu Anh Trí </th>
+      <th>Đào Nhật Khánh</th>
+      <th>Nguyễn Hữu Huy </th>
+      <th>Nguyễn Thành Đăng </th>
+   </tr>
+   <tr>    
+      <td>Phân tích bài toán, xác định chức năng</td>
+      <td>X</td>
+      <td>X</td>
+     <td>X</td>
+     <td>X</td>
+   </tr>
+   <tr>
+      <td>Khảo sát hiện trạng</td>
+     <td>X</td>
+      <td>X</td>
+     <td>X</td>
+     <td>X</td>
+   </tr>
+   <tr>
+      <td>Mô hình hóa yêu cầu</td>
+     <td>X</td>
+      <td>X</td>
+     <td>X</td>
+     <td>X</td>
+   </tr>
+   <tr>
+      <td>Thiết kế Use-Case Diagram</td>
+     <td></td>
+      <td></td>
+     <td>X</td>
+     <td>X</td>
+   </tr>
+   <tr>
+      <td>Thiết kế Activity Diagram</td>
+     <td></td>
+      <td></td>
+     <td>X</td>
+     <td></td>
+   </tr>
+<tr>
+      <td>Thiết kế Sequence Diagram</td>
+     <td></td>
+      <td></td>
+     <td></td>
+     <td>X</td>
+   </tr>
+<tr>
+      <td>Thiết kế dữ liệu</td>
+     <td>X</td>
+      <td>X</td>
+     <td></td>
+     <td></td>
+   </tr>
+<tr>
+      <td>Thiết kế Hệ thống</td>
+     <td></td>
+      <td></td>
+     <td>X</td>
+     <td>X</td>
+   </tr>
+<tr>
+      <td>Thiết kế giao diện</td>
+     <td>X</td>
+      <td>X</td>
+     <td>X</td>
+     <td>X</td>
+   </tr>
+<tr>
+      <td>Thu thập và định dạng dữ liệu mẫu</td>
+     <td></td>
+      <td></td>
+     <td>X</td>
+     <td>X</td>
+   </tr>
+<tr>
+      <td>Thiết kế và xây dựng Front End</td>
+     <td>X</td>
+      <td>X</td>
+     <td>X</td>
+     <td>X</td>
+   </tr>
+<tr>
+      <td>Thiết kế và xây dựng BackEnd</td>
+     <td></td>
+      <td></td>
+     <td>X</td>
+     <td>X</td>
+   </tr>
+<tr>
+      <td>Kiểm thử</td>
+     <td>X</td>
+      <td>X</td>
+     <td>X</td>
+     <td>X</td>
+   </tr>
+</table>
